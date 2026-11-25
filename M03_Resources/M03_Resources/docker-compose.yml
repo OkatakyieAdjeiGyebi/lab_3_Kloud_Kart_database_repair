@@ -1,0 +1,26 @@
+
+services:
+  db:
+    image: postgres:17
+    container_name: kloudkart_postgres
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_DB: kloudkart
+      POSTGRES_USER: kloudadmin
+      POSTGRES_PASSWORD: kloud_dev_password
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - kloudkart_postgres_data:/var/lib/postgresql/data
+      - ./:/workspace:ro
+
+    command:
+      - postgres
+      - -c
+      - max_connections=500
+
+volumes:
+  kloudkart_postgres_data:
