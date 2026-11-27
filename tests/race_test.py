@@ -66,9 +66,9 @@ USAGE
 --------------------------------------------------------------------------------
     pip install psycopg2-binary
     export DATABASE_URL=postgresql://user:pass@localhost:5432/kloudkart
-    python race_test.py                 # all tests
-    python race_test.py --test 1        # one test
-    python race_test.py --verbose       # show every call's result
+    python tests/race_test.py                 # all tests
+    python tests/race_test.py --test 1        # one test
+    python tests/race_test.py --verbose       # show every call's result
 
 The test creates its own products (named 'RACE TEST FIXTURE ...'), uses an
 existing customer, and removes its own fixtures afterwards.

@@ -1,0 +1,1807 @@
+CREATE INDEX
+ANALYZE
+ category_id |    category_name     | products_in_subtree | total_stock | products_at_or_below_threshold | products_with_negative_stock 
+-------------+----------------------+---------------------+-------------+--------------------------------+------------------------------
+         101 | Electronics          |                1238 |       77308 |                            521 |                            6
+         128 | Home Appliances      |                 599 |       40124 |                            228 |                            4
+         110 | Computing            |                 391 |       25551 |                            159 |                            3
+         129 | Kitchen              |                 277 |       18838 |                            113 |                            3
+         114 | Computer Accessories |                 200 |       13621 |                             83 |                            3
+         155 | Groceries            |                 770 |       51789 |                            322 |                            2
+         116 | Mice                 |                  73 |        3676 |                             35 |                            2
+         133 | Kettles              |                  74 |        4545 |                             30 |                            2
+         141 | Fashion              |                 676 |       40840 |                            302 |                            1
+         102 | Phones               |                 395 |       23475 |                            170 |                            1
+         172 | Health and Beauty    |                 376 |       25969 |                            158 |                            1
+         118 | Audio                |                 322 |       21228 |                            138 |                            1
+         142 | Women                |                 284 |       17887 |                            121 |                            1
+         173 | Personal Care        |                 255 |       17375 |                            113 |                            1
+         156 | Beverages            |                 268 |       18085 |                            107 |                            1
+         161 | Staples              |                 262 |       18044 |                            107 |                            1
+         137 | Cooling              |                 183 |       12920 |                             65 |                            1
+         125 | Television           |                 130 |        7054 |                             54 |                            1
+         174 | Skincare             |                 106 |        4835 |                             51 |                            1
+         123 | Speakers             |                  66 |        3869 |                             35 |                            1
+         130 | Blenders             |                  76 |        4950 |                             33 |                            1
+         157 | Soft Drinks          |                  83 |        5679 |                             32 |                            1
+         162 | Rice                 |                  75 |        5338 |                             30 |                            1
+         176 | Sunscreen            |                  56 |        2505 |                             30 |                            1
+         127 | TV Accessories       |                  67 |        2882 |                             30 |                            1
+         104 | Feature Phones       |                  63 |        3830 |                             29 |                            1
+         115 | Keyboards            |                  69 |        5498 |                             29 |                            1
+         138 | Fans                 |                  68 |        2843 |                             27 |                            1
+         146 | Women Accessories    |                  64 |        5154 |                             20 |                            1
+         182 | Baby and Toys        |                 321 |       16756 |                            139 |                            0
+         147 | Men                  |                 256 |       16335 |                            118 |                            0
+         105 | Phone Accessories    |                 265 |       17064 |                            114 |                            0
+         166 | Household            |                 240 |       15660 |                            108 |                            0
+         119 | Headphones           |                 204 |       13910 |                             85 |                            0
+         183 | Baby                 |                 186 |       10815 |                             81 |                            0
+         152 | Children             |                 136 |        6618 |                             63 |                            0
+         167 | Cleaning             |                 131 |        7709 |                             62 |                            0
+         187 | Toys                 |                 135 |        5941 |                             58 |                            0
+         134 | Laundry              |                 139 |        8366 |                             50 |                            0
+         179 | Wellness             |                 121 |        8594 |                             45 |                            0
+         148 | Shirts               |                  74 |        4788 |                             37 |                            0
+         164 | Flour                |                  73 |        4488 |                             35 |                            0
+         145 | Women Bags           |                  75 |        4660 |                             35 |                            0
+         144 | Women Footwear       |                  77 |        4670 |                             35 |                            0
+         106 | Cases                |                  71 |        4704 |                             34 |                            0
+         184 | Diapers              |                  67 |        3655 |                             34 |                            0
+         177 | Haircare             |                  81 |        7191 |                             33 |                            0
+         154 | Kids Footwear        |                  72 |        3392 |                             33 |                            0
+         109 | Power Banks          |                  70 |        3737 |                             33 |                            0
+         169 | Disinfectants        |                  60 |        3550 |                             32 |                            0
+         143 | Dresses              |                  68 |        3403 |                             31 |                            0
+         120 | In-Ear               |                  75 |        5057 |                             31 |                            0
+         168 | Detergents           |                  71 |        4159 |                             30 |                            0
+         153 | Kids Clothing        |                  64 |        3226 |                             30 |                            0
+         150 | Men Footwear         |                  64 |        3697 |                             30 |                            0
+         121 | Over-Ear             |                  63 |        3436 |                             30 |                            0
+         112 | Desktops             |                  80 |        4498 |                             29 |                            0
+         188 | Educational Toys     |                  66 |        2934 |                             29 |                            0
+         131 | Microwaves           |                  76 |        5877 |                             29 |                            0
+         178 | Oral Care            |                  68 |        5349 |                             29 |                            0
+         189 | Outdoor Toys         |                  69 |        3007 |                             29 |                            0
+         151 | Men Accessories      |                  61 |        3226 |                             28 |                            0
+         181 | First Aid            |                  62 |        4017 |                             27 |                            0
+         103 | Smartphones          |                  67 |        2581 |                             27 |                            0
+         160 | Tea and Coffee       |                  62 |        4329 |                             27 |                            0
+         159 | Juices               |                  66 |        4833 |                             26 |                            0
+         186 | Baby Care            |                  58 |        3433 |                             25 |                            0
+         136 | Irons                |                  70 |        4082 |                             25 |                            0
+         113 | Monitors             |                  54 |        3653 |                             25 |                            0
+         135 | Washing Machines     |                  69 |        4284 |                             25 |                            0
+         107 | Chargers             |                  62 |        4482 |                             24 |                            0
+         126 | Smart TVs            |                  63 |        4172 |                             24 |                            0
+         122 | True Wireless        |                  66 |        5417 |                             24 |                            0
+         170 | Paper Goods          |                  47 |        3196 |                             23 |                            0
+         108 | Screen Protectors    |                  62 |        4141 |                             23 |                            0
+         171 | Toiletries           |                  62 |        4755 |                             23 |                            0
+         149 | Trousers             |                  57 |        4624 |                             23 |                            0
+         185 | Baby Feeding         |                  61 |        3727 |                             22 |                            0
+         111 | Laptops              |                  57 |        3779 |                             22 |                            0
+         140 | Refrigerators        |                  58 |        5735 |                             22 |                            0
+         158 | Water                |                  57 |        3244 |                             22 |                            0
+         132 | Cookers              |                  51 |        3466 |                             21 |                            0
+         175 | Moisturisers         |                  50 |        2330 |                             21 |                            0
+         163 | Oil                  |                  60 |        4569 |                             21 |                            0
+         165 | Sugar and Salt       |                  54 |        3649 |                             21 |                            0
+         117 | Laptop Bags          |                  58 |        4447 |                             19 |                            0
+         124 | Soundbars            |                  52 |        3449 |                             18 |                            0
+         180 | Supplements          |                  59 |        4577 |                             18 |                            0
+         139 | Air Conditioners     |                  57 |        4342 |                             16 |                            0
+        9002 | Promotions           |                   6 |         440 |                              3 |                            0
+        9001 | Seasonal Promotions  |                   6 |         440 |                              3 |                            0
+        9005 | Back to School       |                   0 |           0 |                              0 |                            0
+        9003 | Clearance            |                   0 |           0 |                              0 |                            0
+        9004 | Flash Sale Items     |                   0 |           0 |                              0 |                            0
+(94 rows)
+
+ product_id |          product_name           |    category_name    | stock_quantity |       stock_alert        
+------------+---------------------------------+---------------------+----------------+--------------------------
+       5057 | Asus Fan                        | Fans                |             -4 | CRITICAL: NEGATIVE STOCK
+       5005 | LG Mice XL                      | Mice                |             -4 | CRITICAL: NEGATIVE STOCK
+       5391 | Unilever Keyboard Lite          | Keyboards           |             -4 | CRITICAL: NEGATIVE STOCK
+       7390 | Ideal Kettle Mini               | Kettles             |             -3 | CRITICAL: NEGATIVE STOCK
+       8107 | JBL Speaker Mini                | Speakers            |             -2 | CRITICAL: NEGATIVE STOCK
+       5322 | Midea Rice 3                    | Rice                |             -2 | CRITICAL: NEGATIVE STOCK
+       6399 | Anker Sunscreen Max             | Sunscreen           |             -1 | CRITICAL: NEGATIVE STOCK
+       8353 | Infinix TV Accessorie           | TV Accessories      |             -1 | CRITICAL: NEGATIVE STOCK
+       6295 | JBL Kettle Mini                 | Kettles             |             -1 | CRITICAL: NEGATIVE STOCK
+       6148 | Kasapreko Mice                  | Mice                |             -1 | CRITICAL: NEGATIVE STOCK
+       8862 | Sunlight Women Accessorie 2     | Women Accessories   |             -1 | CRITICAL: NEGATIVE STOCK
+       6392 | Tecno Blender 2                 | Blenders            |             -1 | CRITICAL: NEGATIVE STOCK
+       7049 | Tecno Feature Phone 3           | Feature Phones      |             -1 | CRITICAL: NEGATIVE STOCK
+       8659 | Zeepay Soft Drink 3             | Soft Drinks         |             -1 | CRITICAL: NEGATIVE STOCK
+       5749 | Acer Blender Lite               | Blenders            |              0 | OUT OF STOCK
+       7260 | Acer Detergent Plus             | Detergents          |              0 | OUT OF STOCK
+       7810 | Acer Diaper Mini                | Diapers             |              0 | OUT OF STOCK
+       5901 | Acer Disinfectant Lite          | Disinfectants       |              0 | OUT OF STOCK
+       8559 | Acer Disinfectant XL            | Disinfectants       |              0 | OUT OF STOCK
+       6329 | Acer Flip Cover 2               | Cases               |              0 | OUT OF STOCK
+       5313 | Acer In-Ear Lite                | In-Ear              |              0 | OUT OF STOCK
+       6709 | Acer Men Accessorie 3           | Men Accessories     |              0 | OUT OF STOCK
+       5157 | Acer Moisturiser Lite           | Moisturisers        |              0 | OUT OF STOCK
+       7952 | Acer Smart TV Mini              | Smart TVs           |              0 | OUT OF STOCK
+       6850 | Acer Tea and Coffee 2           | Tea and Coffee      |              0 | OUT OF STOCK
+       5092 | Acer Women Footwear 3           | Women Footwear      |              0 | OUT OF STOCK
+       9010 | Anker Air Conditioner Plus      | Air Conditioners    |              0 | OUT OF STOCK
+       8239 | Anker Air Conditioner XL        | Air Conditioners    |              0 | OUT OF STOCK
+       5337 | Anker Clear Case 3              | Cases               |              0 | OUT OF STOCK
+       5613 | Anker Cooker XL                 | Cookers             |              0 | OUT OF STOCK
+       6010 | Anker Detergent 2               | Detergents          |              0 | OUT OF STOCK
+       6736 | Anker Dresse Lite               | Dresses             |              0 | OUT OF STOCK
+       8363 | Anker Educational Toy           | Educational Toys    |              0 | OUT OF STOCK
+       5190 | Anker First Aid Lite            | First Aid           |              0 | OUT OF STOCK
+       7750 | Anker Flour Mini                | Flour               |              0 | OUT OF STOCK
+       6046 | Anker Iron Max                  | Irons               |              0 | OUT OF STOCK
+       8115 | Anker Kettle Lite               | Kettles             |              0 | OUT OF STOCK
+       8529 | Anker Keyboard Lite             | Keyboards           |              0 | OUT OF STOCK
+       5835 | Anker Kids Footwear 3           | Kids Footwear       |              0 | OUT OF STOCK
+       7554 | Anker Laptop Bag Lite           | Laptop Bags         |              0 | OUT OF STOCK
+       5405 | Anker Men Accessorie Plus       | Men Accessories     |              0 | OUT OF STOCK
+       6116 | Anker Oral Care                 | Oral Care           |              0 | OUT OF STOCK
+       6946 | Anker Oral Care Mini            | Oral Care           |              0 | OUT OF STOCK
+       5207 | Anker Over-Ear Plus             | Over-Ear            |              0 | OUT OF STOCK
+       5393 | Anker Screen Protector          | Screen Protectors   |              0 | OUT OF STOCK
+       6254 | Anker Smart TV Max              | Smart TVs           |              0 | OUT OF STOCK
+       6901 | Anker Speaker Max               | Speakers            |              0 | OUT OF STOCK
+       7642 | Anker Sugar and Salt Lite       | Sugar and Salt      |              0 | OUT OF STOCK
+       8994 | Anker Sugar and Salt Mini       | Sugar and Salt      |              0 | OUT OF STOCK
+       8103 | Anker Toiletrie                 | Toiletries          |              0 | OUT OF STOCK
+       7899 | Asus Detergent Mini             | Detergents          |              0 | OUT OF STOCK
+       8819 | Asus Diaper XL                  | Diapers             |              0 | OUT OF STOCK
+       6175 | Asus Disinfectant Lite          | Disinfectants       |              0 | OUT OF STOCK
+       7684 | Asus Educational Toy Mini       | Educational Toys    |              0 | OUT OF STOCK
+       7832 | Asus Kids Footwear XL           | Kids Footwear       |              0 | OUT OF STOCK
+       6469 | Asus Monitor                    | Monitors            |              0 | OUT OF STOCK
+       5081 | Asus Oral Care 3                | Oral Care           |              0 | OUT OF STOCK
+       7617 | Asus Outdoor Toy Lite           | Outdoor Toys        |              0 | OUT OF STOCK
+       8947 | Asus Rice Lite                  | Rice                |              0 | OUT OF STOCK
+       5248 | Asus Shirt Max                  | Shirts              |              0 | OUT OF STOCK
+       6566 | Asus Speaker 2                  | Speakers            |              0 | OUT OF STOCK
+       5974 | Asus Sugar and Salt Plus        | Sugar and Salt      |              0 | OUT OF STOCK
+       6389 | Asus Tea and Coffee Mini        | Tea and Coffee      |              0 | OUT OF STOCK
+       7346 | Asus True Wirele XL             | True Wireless       |              0 | OUT OF STOCK
+       6792 | Asus Wall Adapter               | Chargers            |              0 | OUT OF STOCK
+       7246 | Asus Wall Adapter Max           | Chargers            |              0 | OUT OF STOCK
+       7475 | Asus Women Bag 2                | Women Bags          |              0 | OUT OF STOCK
+       8169 | Asus Women Bag Lite             | Women Bags          |              0 | OUT OF STOCK
+       6508 | Binatone Air Conditioner Lite   | Air Conditioners    |              0 | OUT OF STOCK
+       5732 | Binatone Baby Feeding 3         | Baby Feeding        |              0 | OUT OF STOCK
+       5595 | Binatone Desktop Max            | Desktops            |              0 | OUT OF STOCK
+       8665 | Binatone Detergent              | Detergents          |              0 | OUT OF STOCK
+       7659 | Binatone Detergent Mini         | Detergents          |              0 | OUT OF STOCK
+       5636 | Binatone Kids Footwear Lite     | Kids Footwear       |              0 | OUT OF STOCK
+       7192 | Binatone Microwave 2            | Microwaves          |              0 | OUT OF STOCK
+       7200 | Binatone Sugar and Salt         | Sugar and Salt      |              0 | OUT OF STOCK
+       6656 | Binatone Sugar and Salt Lite    | Sugar and Salt      |              0 | OUT OF STOCK
+       5950 | Binatone Sunscreen Mini         | Sunscreen           |              0 | OUT OF STOCK
+       8417 | Binatone Washing Machine        | Washing Machines    |              0 | OUT OF STOCK
+       5890 | Binatone Water Mini             | Water               |              0 | OUT OF STOCK
+       7438 | Binatone Women Accessorie Plus  | Women Accessories   |              0 | OUT OF STOCK
+       8310 | Binatone Women Footwear Mini    | Women Footwear      |              0 | OUT OF STOCK
+       5741 | Bruhm Desktop 3                 | Desktops            |              0 | OUT OF STOCK
+       5243 | Bruhm Desktop XL                | Desktops            |              0 | OUT OF STOCK
+       8048 | Bruhm Disinfectant Max          | Disinfectants       |              0 | OUT OF STOCK
+       7487 | Bruhm Disinfectant Mini         | Disinfectants       |              0 | OUT OF STOCK
+       7986 | Bruhm Disinfectant Plus         | Disinfectants       |              0 | OUT OF STOCK
+       8835 | Bruhm Flour XL                  | Flour               |              0 | OUT OF STOCK
+       6761 | Bruhm Juice Max                 | Juices              |              0 | OUT OF STOCK
+       5989 | Bruhm Men Accessorie Lite       | Men Accessories     |              0 | OUT OF STOCK
+       7380 | Bruhm Men Footwear Lite         | Men Footwear        |              0 | OUT OF STOCK
+       5300 | Bruhm Neo Max                   | Smartphones         |              0 | OUT OF STOCK
+       7560 | Bruhm Power Bank Lite           | Power Banks         |              0 | OUT OF STOCK
+       6559 | Bruhm Smart TV                  | Smart TVs           |              0 | OUT OF STOCK
+       8448 | Bruhm Sugar and Salt 3          | Sugar and Salt      |              0 | OUT OF STOCK
+       6978 | Bruhm Women Bag Mini            | Women Bags          |              0 | OUT OF STOCK
+       8643 | Dell Air Conditioner Lite       | Air Conditioners    |              0 | OUT OF STOCK
+       7942 | Dell Desktop 2                  | Desktops            |              0 | OUT OF STOCK
+       8191 | Dell Feature Phone 2            | Feature Phones      |              0 | OUT OF STOCK
+       5820 | Dell Flour XL                   | Flour               |              0 | OUT OF STOCK
+       6277 | Dell Microwave 3                | Microwaves          |              0 | OUT OF STOCK
+       5780 | Dell Soft Drink Max             | Soft Drinks         |              0 | OUT OF STOCK
+       5907 | Dell Speaker XL                 | Speakers            |              0 | OUT OF STOCK
+       7462 | Dell Toiletrie Plus             | Toiletries          |              0 | OUT OF STOCK
+       8686 | Dell TV Accessorie              | TV Accessories      |              0 | OUT OF STOCK
+       6328 | Dell USB-C Cable Mini           | Seasonal Promotions |              0 | OUT OF STOCK
+       8243 | Dell VivoBook 3                 | Laptops             |              0 | OUT OF STOCK
+       6492 | Fanmilk Baby Feeding Plus       | Baby Feeding        |              0 | OUT OF STOCK
+       5369 | Fanmilk Blender 2               | Blenders            |              0 | OUT OF STOCK
+       5912 | Fanmilk Camon 2                 | Smartphones         |              0 | OUT OF STOCK
+       5185 | Fanmilk Camon Max               | Smartphones         |              0 | OUT OF STOCK
+       8800 | Fanmilk Car Charger Mini        | Chargers            |              0 | OUT OF STOCK
+       7388 | Fanmilk Diaper                  | Diapers             |              0 | OUT OF STOCK
+       6301 | Fanmilk In-Ear                  | In-Ear              |              0 | OUT OF STOCK
+       5456 | Fanmilk In-Ear 3                | In-Ear              |              0 | OUT OF STOCK
+       6689 | Fanmilk Juice 2                 | Juices              |              0 | OUT OF STOCK
+       9018 | Fanmilk Kettle                  | Kettles             |              0 | OUT OF STOCK
+       6690 | Fanmilk Laptop Bag              | Laptop Bags         |              0 | OUT OF STOCK
+       7534 | Fanmilk Men Accessorie Plus     | Men Accessories     |              0 | OUT OF STOCK
+       8915 | Fanmilk Monitor 2               | Monitors            |              0 | OUT OF STOCK
+       7289 | Fanmilk Outdoor Toy 2           | Outdoor Toys        |              0 | OUT OF STOCK
+       6517 | Fanmilk Outdoor Toy 3           | Outdoor Toys        |              0 | OUT OF STOCK
+       8431 | Fanmilk Over-Ear Max            | Over-Ear            |              0 | OUT OF STOCK
+       7394 | Fanmilk Soundbar Max            | Soundbars           |              0 | OUT OF STOCK
+       7607 | Fanmilk Tea and Coffee Max      | Tea and Coffee      |              0 | OUT OF STOCK
+       6953 | Fanmilk Toiletrie 3             | Toiletries          |              0 | OUT OF STOCK
+       6158 | Fanmilk Trouser Mini            | Trousers            |              0 | OUT OF STOCK
+       8989 | Fanmilk True Wirele Plus        | True Wireless       |              0 | OUT OF STOCK
+       5487 | Fanmilk TV Accessorie XL        | TV Accessories      |              0 | OUT OF STOCK
+       8398 | Fanmilk Washing Machine 3       | Washing Machines    |              0 | OUT OF STOCK
+       6791 | Fanmilk Water 2                 | Water               |              0 | OUT OF STOCK
+       8157 | Fanmilk Women Bag 3             | Women Bags          |              0 | OUT OF STOCK
+       6268 | Fanmilk Women Footwear 2        | Women Footwear      |              0 | OUT OF STOCK
+       7008 | Frytol Baby Care 3              | Baby Care           |              0 | OUT OF STOCK
+       8633 | Frytol Diaper Plus              | Diapers             |              0 | OUT OF STOCK
+       6347 | Frytol Fan Lite                 | Fans                |              0 | OUT OF STOCK
+       8575 | Frytol Feature Phone Plus       | Feature Phones      |              0 | OUT OF STOCK
+       6006 | Frytol Flip Cover XL            | Cases               |              0 | OUT OF STOCK
+       5037 | Frytol Men Footwear Max         | Men Footwear        |              0 | OUT OF STOCK
+       7587 | Frytol Men Footwear Mini        | Men Footwear        |              0 | OUT OF STOCK
+       5429 | Frytol Mice Mini                | Mice                |              0 | OUT OF STOCK
+       6730 | Frytol Outdoor Toy 2            | Outdoor Toys        |              0 | OUT OF STOCK
+       6944 | Frytol Over-Ear 2               | Over-Ear            |              0 | OUT OF STOCK
+       6892 | Frytol Paper Good 2             | Paper Goods         |              0 | OUT OF STOCK
+       6275 | Frytol Screen Protector XL      | Screen Protectors   |              0 | OUT OF STOCK
+       7252 | Frytol Shirt 2                  | Shirts              |              0 | OUT OF STOCK
+       7668 | Frytol Tea and Coffee 2         | Tea and Coffee      |              0 | OUT OF STOCK
+       8114 | Frytol True Wirele Lite         | True Wireless       |              0 | OUT OF STOCK
+       7953 | Frytol TV Accessorie XL         | TV Accessories      |              0 | OUT OF STOCK
+       8580 | Gino Blender 3                  | Blenders            |              0 | OUT OF STOCK
+       6848 | Gino Blender Mini               | Blenders            |              0 | OUT OF STOCK
+       5709 | Gino Clear Case Plus            | Cases               |              0 | OUT OF STOCK
+       7859 | Gino Cooker 3                   | Cookers             |              0 | OUT OF STOCK
+       5389 | Gino Desktop XL                 | Desktops            |              0 | OUT OF STOCK
+       7844 | Gino Fast Charger 3             | Chargers            |              0 | OUT OF STOCK
+       8036 | Gino Haircare Lite              | Haircare            |              0 | OUT OF STOCK
+       7505 | Gino Iron XL                    | Irons               |              0 | OUT OF STOCK
+       5041 | Gino Juice Lite                 | Juices              |              0 | OUT OF STOCK
+       7517 | Gino Kids Footwear 3            | Kids Footwear       |              0 | OUT OF STOCK
+       8602 | Gino Kids Footwear Mini         | Kids Footwear       |              0 | OUT OF STOCK
+       5468 | Gino Men Accessorie Plus        | Men Accessories     |              0 | OUT OF STOCK
+       7910 | Gino Men Footwear               | Men Footwear        |              0 | OUT OF STOCK
+       7779 | Gino Rice Plus                  | Rice                |              0 | OUT OF STOCK
+       8094 | Gino Shirt 2                    | Shirts              |              0 | OUT OF STOCK
+       5676 | Gino Shirt Mini                 | Shirts              |              0 | OUT OF STOCK
+       5142 | Gino Smart TV 3                 | Smart TVs           |              0 | OUT OF STOCK
+       6294 | Gino Soft Drink Plus            | Soft Drinks         |              0 | OUT OF STOCK
+       7825 | Gino Speaker Lite               | Speakers            |              0 | OUT OF STOCK
+       8203 | Gino Sunscreen Plus             | Sunscreen           |              0 | OUT OF STOCK
+       5294 | Gino Tea and Coffee Lite        | Tea and Coffee      |              0 | OUT OF STOCK
+       6898 | Gino Wall Adapter 3             | Chargers            |              0 | OUT OF STOCK
+       5540 | Gino Water Mini                 | Water               |              0 | OUT OF STOCK
+       7773 | Gino Women Accessorie Lite      | Women Accessories   |              0 | OUT OF STOCK
+       5981 | Gino Women Footwear 2           | Women Footwear      |              0 | OUT OF STOCK
+       8556 | Hisense Aspire Mini             | Laptops             |              0 | OUT OF STOCK
+       8925 | Hisense Camon Mini              | Smartphones         |              0 | OUT OF STOCK
+       8827 | Hisense Camon XL                | Smartphones         |              0 | OUT OF STOCK
+       8829 | Hisense Clear Case Mini         | Cases               |              0 | OUT OF STOCK
+       8374 | Hisense Diaper Plus             | Diapers             |              0 | OUT OF STOCK
+       6093 | Hisense Kids Footwear           | Kids Footwear       |              0 | OUT OF STOCK
+       7460 | Hisense Men Footwear 2          | Men Footwear        |              0 | OUT OF STOCK
+       8493 | Hisense Men Footwear XL         | Men Footwear        |              0 | OUT OF STOCK
+       8644 | Hisense Monitor Max             | Monitors            |              0 | OUT OF STOCK
+       7536 | Hisense Power Bank              | Power Banks         |              0 | OUT OF STOCK
+       8750 | Hisense Screen Protector XL     | Screen Protectors   |              0 | OUT OF STOCK
+       6446 | Hisense Tea and Coffee 3        | Tea and Coffee      |              0 | OUT OF STOCK
+       6084 | Hisense Women Bag 3             | Women Bags          |              0 | OUT OF STOCK
+       5791 | HP Clear Case XL                | Cases               |              0 | OUT OF STOCK
+       5735 | HP First Aid                    | First Aid           |              0 | OUT OF STOCK
+       7163 | HP Hot 2                        | Smartphones         |              0 | OUT OF STOCK
+       8735 | HP Iron Lite                    | Irons               |              0 | OUT OF STOCK
+       7147 | HP Iron XL                      | Irons               |              0 | OUT OF STOCK
+       5707 | HP Oil                          | Oil                 |              0 | OUT OF STOCK
+       6068 | HP Power Bank Lite              | Power Banks         |              0 | OUT OF STOCK
+       7672 | HP Screen Protector Lite        | Screen Protectors   |              0 | OUT OF STOCK
+       5466 | HP Screen Protector Max         | Screen Protectors   |              0 | OUT OF STOCK
+       8551 | HP Tea and Coffee 3             |                     |              0 | OUT OF STOCK
+       7414 | HP Toiletrie Lite               | Toiletries          |              0 | OUT OF STOCK
+       5492 | Ideal Aspire Max                | Laptops             |              0 | OUT OF STOCK
+       5481 | Ideal Diaper Lite               | Diapers             |              0 | OUT OF STOCK
+       6612 | Ideal Disinfectant Plus         | Disinfectants       |              0 | OUT OF STOCK
+       7865 | Ideal Dresse                    | Dresses             |              0 | OUT OF STOCK
+       5917 | Ideal Flour Lite                | Flour               |              0 | OUT OF STOCK
+       7383 | Ideal Flour Plus                | Flour               |              0 | OUT OF STOCK
+       5651 | Ideal Kettle                    | Kettles             |              0 | OUT OF STOCK
+       5797 | Ideal Kettle Max                | Kettles             |              0 | OUT OF STOCK
+       7372 | Ideal Mice XL                   | Mice                |              0 | OUT OF STOCK
+       8229 | Ideal Neo Lite                  | Smartphones         |              0 | OUT OF STOCK
+       7768 | Ideal Refrigerator              | Refrigerators       |              0 | OUT OF STOCK
+       6682 | Ideal Screen Protector 2        | Screen Protectors   |              0 | OUT OF STOCK
+       5417 | Ideal Soundbar 2                | Soundbars           |              0 | OUT OF STOCK
+       5827 | Ideal Speaker                   | Speakers            |              0 | OUT OF STOCK
+       5133 | Ideal Sugar and Salt            | Sugar and Salt      |              0 | OUT OF STOCK
+       5311 | Ideal Sunscreen Lite            | Sunscreen           |              0 | OUT OF STOCK
+       7807 | Ideal TV Accessorie Lite        | TV Accessories      |              0 | OUT OF STOCK
+       7714 | Ideal Women Bag XL              | Women Bags          |              0 | OUT OF STOCK
+       6263 | Infinix Diaper Lite             | Diapers             |              0 | OUT OF STOCK
+       6728 | Infinix Diaper Plus             | Diapers             |              0 | OUT OF STOCK
+       6246 | Infinix Disinfectant 3          | Disinfectants       |              0 | OUT OF STOCK
+       7426 | Infinix Disinfectant Lite       | Disinfectants       |              0 | OUT OF STOCK
+       7580 | Infinix Educational Toy Lite    | Educational Toys    |              0 | OUT OF STOCK
+       8992 | Infinix Fan Plus                | Fans                |              0 | OUT OF STOCK
+       5198 | Infinix Juice 2                 | Juices              |              0 | OUT OF STOCK
+       5887 | Infinix Kids Clothing Mini      | Kids Clothing       |              0 | OUT OF STOCK
+       7852 | Infinix Men Accessorie Max      | Men Accessories     |              0 | OUT OF STOCK
+       5346 | Infinix Oil                     | Oil                 |              0 | OUT OF STOCK
+       5593 | Infinix Oral Care Mini          | Oral Care           |              0 | OUT OF STOCK
+       8730 | Infinix ProBook Lite            | Laptops             |              0 | OUT OF STOCK
+       7349 | Infinix Rugged Case             | Cases               |              0 | OUT OF STOCK
+       8742 | Infinix Shirt 2                 | Shirts              |              0 | OUT OF STOCK
+       5159 | Infinix Sunscreen Lite          | Sunscreen           |              0 | OUT OF STOCK
+       6767 | Infinix Washing Machine XL      | Washing Machines    |              0 | OUT OF STOCK
+       8312 | Infinix Women Bag Lite          | Women Bags          |              0 | OUT OF STOCK
+       8893 | Itel Baby Care 2                | Baby Care           |              0 | OUT OF STOCK
+       5980 | Itel Baby Care Lite             | Baby Care           |              0 | OUT OF STOCK
+       6002 | Itel Dresse 2                   | Dresses             |              0 | OUT OF STOCK
+       6393 | Itel Educational Toy            | Educational Toys    |              0 | OUT OF STOCK
+       8300 | Itel Iron 3                     | Irons               |              0 | OUT OF STOCK
+       5461 | Itel Kettle Max                 | Kettles             |              0 | OUT OF STOCK
+       9004 | Itel Keyboard Plus              | Keyboards           |              0 | OUT OF STOCK
+       8101 | Itel Keyboard Plus              | Keyboards           |              0 | OUT OF STOCK
+       7353 | Itel Laptop Bag Plus            | Laptop Bags         |              0 | OUT OF STOCK
+       7790 | Itel Men Footwear 3             | Men Footwear        |              0 | OUT OF STOCK
+       6426 | Itel Microwave                  | Microwaves          |              0 | OUT OF STOCK
+       6884 | Itel Moisturiser Plus           | Moisturisers        |              0 | OUT OF STOCK
+       7393 | Itel Note Lite                  | Smartphones         |              0 | OUT OF STOCK
+       8708 | Itel Power Bank 2               | Power Banks         |              0 | OUT OF STOCK
+       8894 | Itel Refrigerator Mini          | Refrigerators       |              0 | OUT OF STOCK
+       8172 | Itel Speaker                    | Speakers            |              0 | OUT OF STOCK
+       6671 | Itel Tea and Coffee 3           | Tea and Coffee      |              0 | OUT OF STOCK
+       6700 | Itel Washing Machine Plus       | Washing Machines    |              0 | OUT OF STOCK
+       8672 | Itel Women Bag Plus             | Women Bags          |              0 | OUT OF STOCK
+       8555 | JBL Blender Plus                | Blenders            |              0 | OUT OF STOCK
+       8071 | JBL Desktop Lite                | Desktops            |              0 | OUT OF STOCK
+       7040 | JBL In-Ear Max                  | In-Ear              |              0 | OUT OF STOCK
+       8821 | JBL Keyboard Plus               | Keyboards           |              0 | OUT OF STOCK
+       7728 | JBL Kids Clothing Lite          | Kids Clothing       |              0 | OUT OF STOCK
+       5998 | JBL Kids Clothing Mini          | Kids Clothing       |              0 | OUT OF STOCK
+       6652 | JBL Microwave Mini              | Microwaves          |              0 | OUT OF STOCK
+       8586 | JBL Moisturiser                 | Moisturisers        |              0 | OUT OF STOCK
+       8435 | JBL Moisturiser 3               | Moisturisers        |              0 | OUT OF STOCK
+       8125 | JBL Rice Max                    | Rice                |              0 | OUT OF STOCK
+       5781 | JBL Screen Protector 3          | Screen Protectors   |              0 | OUT OF STOCK
+       8929 | JBL Screen Protector Mini       | Screen Protectors   |              0 | OUT OF STOCK
+       8307 | JBL Speaker 3                   | Speakers            |              0 | OUT OF STOCK
+       6302 | JBL Sunscreen Plus              | Sunscreen           |              0 | OUT OF STOCK
+       5195 | JBL Sunscreen XL                | Sunscreen           |              0 | OUT OF STOCK
+       8783 | JBL True Wirele Plus            | True Wireless       |              0 | OUT OF STOCK
+       6358 | JBL VivoBook                    | Laptops             |              0 | OUT OF STOCK
+       5428 | JBL Washing Machine 3           | Washing Machines    |              0 | OUT OF STOCK
+       8898 | JBL Women Bag Plus              | Women Bags          |              0 | OUT OF STOCK
+       6128 | JBL Women Footwear              | Women Footwear      |              0 | OUT OF STOCK
+       7440 | JBL Women Footwear Lite         | Women Footwear      |              0 | OUT OF STOCK
+       7233 | Kasapreko Air Conditioner 3     | Air Conditioners    |              0 | OUT OF STOCK
+       7340 | Kasapreko Baby Care XL          | Baby Care           |              0 | OUT OF STOCK
+       5661 | Kasapreko Baby Feeding          | Baby Feeding        |              0 | OUT OF STOCK
+       6421 | Kasapreko Disinfectant Max      | Disinfectants       |              0 | OUT OF STOCK
+       5279 | Kasapreko Educational Toy       | Educational Toys    |              0 | OUT OF STOCK
+       5028 | Kasapreko Haircare              | Haircare            |              0 | OUT OF STOCK
+       5097 | Kasapreko Haircare Lite         | Haircare            |              0 | OUT OF STOCK
+       5955 | Kasapreko Haircare XL           | Haircare            |              0 | OUT OF STOCK
+       7700 | Kasapreko IdeaPad Max           | Laptops             |              0 | OUT OF STOCK
+       6349 | Kasapreko Kettle Mini           | Kettles             |              0 | OUT OF STOCK
+       6820 | Kasapreko Kettle XL             | Kettles             |              0 | OUT OF STOCK
+       6357 | Kasapreko Mice Max              | Mice                |              0 | OUT OF STOCK
+       5096 | Kasapreko Oral Care Lite        | Oral Care           |              0 | OUT OF STOCK
+       8367 | Kasapreko Outdoor Toy Lite      | Outdoor Toys        |              0 | OUT OF STOCK
+       8810 | Kasapreko Power Bank Plus       | Power Banks         |              0 | OUT OF STOCK
+       7638 | Kasapreko Soundbar 3            | Soundbars           |              0 | OUT OF STOCK
+       5011 | Kasapreko Speaker Max           | Speakers            |              0 | OUT OF STOCK
+       8486 | Kasapreko Toiletrie             | Toiletries          |              0 | OUT OF STOCK
+       7669 | Kasapreko True Wirele Plus      | True Wireless       |              0 | OUT OF STOCK
+       8079 | Kasapreko TV Accessorie Mini    | TV Accessories      |              0 | OUT OF STOCK
+       8042 | Kasapreko Women Accessorie Mini | Women Accessories   |              0 | OUT OF STOCK
+       7356 | Kasapreko Women Footwear 3      | Women Footwear      |              0 | OUT OF STOCK
+       6173 | Kasapreko Women Footwear XL     | Women Footwear      |              0 | OUT OF STOCK
+       5996 | Kiwi Baby Care Max              | Baby Care           |              0 | OUT OF STOCK
+       7493 | Kiwi Blender Plus               | Blenders            |              0 | OUT OF STOCK
+       7164 | Kiwi Diaper Plus                | Diapers             |              0 | OUT OF STOCK
+       7670 | Kiwi Fan 2                      | Fans                |              0 | OUT OF STOCK
+       8027 | Kiwi In-Ear XL                  | In-Ear              |              0 | OUT OF STOCK
+       6760 | Kiwi Kids Footwear Mini         | Kids Footwear       |              0 | OUT OF STOCK
+       7166 | Kiwi Mice                       | Mice                |              0 | OUT OF STOCK
+       6917 | Kiwi Mice 2                     | Mice                |              0 | OUT OF STOCK
+       8786 | Kiwi Microwave Plus             | Microwaves          |              0 | OUT OF STOCK
+       6997 | Kiwi Supplement Mini            | Supplements         |              0 | OUT OF STOCK
+       5861 | Kiwi Trouser Mini               | Trousers            |              0 | OUT OF STOCK
+       7956 | Kiwi Women Footwear 3           | Women Footwear      |              0 | OUT OF STOCK
+       6968 | Lenovo Baby Care Lite           | Baby Care           |              0 | OUT OF STOCK
+       5403 | Lenovo Blender Lite             | Blenders            |              0 | OUT OF STOCK
+       7264 | Lenovo Car Charger              |                     |              0 | OUT OF STOCK
+       5688 | Lenovo Diaper Plus              | Diapers             |              0 | OUT OF STOCK
+       8839 | Lenovo Fan Mini                 | Fans                |              0 | OUT OF STOCK
+       5026 | Lenovo Flour 3                  | Flour               |              0 | OUT OF STOCK
+       8837 | Lenovo Inspiron Max             | Laptops             |              0 | OUT OF STOCK
+       5881 | Lenovo Men Footwear Plus        | Men Footwear        |              0 | OUT OF STOCK
+       5677 | Lenovo Microwave 2              | Microwaves          |              0 | OUT OF STOCK
+       7621 | Lenovo Oil 2                    | Oil                 |              0 | OUT OF STOCK
+       7680 | Lenovo Power Bank 2             | Power Banks         |              0 | OUT OF STOCK
+       9011 | Lenovo Power Bank 2             | Power Banks         |              0 | OUT OF STOCK
+       6557 | Lenovo Women Footwear Max       | Women Footwear      |              0 | OUT OF STOCK
+       7367 | LG Desktop                      | Desktops            |              0 | OUT OF STOCK
+       8324 | LG Dresse Max                   | Dresses             |              0 | OUT OF STOCK
+       6805 | LG Dresse XL                    | Dresses             |              0 | OUT OF STOCK
+       8359 | LG Educational Toy 2            | Educational Toys    |              0 | OUT OF STOCK
+       7543 | LG First Aid Mini               | First Aid           |              0 | OUT OF STOCK
+       8167 | LG Flour Lite                   | Flour               |              0 | OUT OF STOCK
+       7392 | LG Haircare XL                  | Haircare            |              0 | OUT OF STOCK
+       7566 | LG Inspiron                     | Laptops             |              0 | OUT OF STOCK
+       7083 | LG Iron 3                       | Irons               |              0 | OUT OF STOCK
+       7849 | LG Juice Lite                   | Juices              |              0 | OUT OF STOCK
+       6372 | LG Kettle Max                   | Kettles             |              0 | OUT OF STOCK
+       8183 | LG Keyboard                     | Keyboards           |              0 | OUT OF STOCK
+       7447 | LG Mice Lite                    | Mice                |              0 | OUT OF STOCK
+       8475 | LG Moisturiser                  | Moisturisers        |              0 | OUT OF STOCK
+       6591 | LG Note Max                     | Smartphones         |              0 | OUT OF STOCK
+       8129 | LG Oil                          | Oil                 |              0 | OUT OF STOCK
+       5464 | LG Rice                         | Rice                |              0 | OUT OF STOCK
+       5061 | LG Smart TV Mini                | Smart TVs           |              0 | OUT OF STOCK
+       5877 | LG Soft Drink                   | Soft Drinks         |              0 | OUT OF STOCK
+       8419 | LG Speaker Max                  | Speakers            |              0 | OUT OF STOCK
+       8407 | Melcom Disinfectant 3           | Disinfectants       |              0 | OUT OF STOCK
+       6054 | Melcom Fan Plus                 | Fans                |              0 | OUT OF STOCK
+       7089 | Melcom First Aid Lite           | First Aid           |              0 | OUT OF STOCK
+       5568 | Melcom Kids Clothing XL         | Kids Clothing       |              0 | OUT OF STOCK
+       5582 | Melcom Mice Lite                | Mice                |              0 | OUT OF STOCK
+       7079 | Melcom Oral Care Lite           | Oral Care           |              0 | OUT OF STOCK
+       5983 | Melcom Screen Protector Lite    | Screen Protectors   |              0 | OUT OF STOCK
+       7567 | Melcom Sugar and Salt 2         | Sugar and Salt      |              0 | OUT OF STOCK
+       7868 | Melcom Trouser 2                | Trousers            |              0 | OUT OF STOCK
+       5261 | Melcom TV Accessorie Max        | TV Accessories      |              0 | OUT OF STOCK
+       5163 | Melcom Women Bag Lite           | Women Bags          |              0 | OUT OF STOCK
+       6925 | Midea Air Conditioner Max       | Air Conditioners    |              0 | OUT OF STOCK
+       5705 | Midea Car Charger 3             | Chargers            |              0 | OUT OF STOCK
+       8044 | Midea Cooker 3                  | Cookers             |              0 | OUT OF STOCK
+       8156 | Midea First Aid 3               | First Aid           |              0 | OUT OF STOCK
+       8055 | Midea Hot Mini                  | Smartphones         |              0 | OUT OF STOCK
+       9022 | Midea Juice Max                 | Juices              |              0 | OUT OF STOCK
+       7282 | Midea Juice Max                 | Juices              |              0 | OUT OF STOCK
+       7481 | Midea Kettle Lite               | Kettles             |              0 | OUT OF STOCK
+       6318 | Midea Microwave Lite            | Microwaves          |              0 | OUT OF STOCK
+       6651 | Midea Oral Care Plus            | Oral Care           |              0 | OUT OF STOCK
+       6212 | Midea Outdoor Toy 3             | Outdoor Toys        |              0 | OUT OF STOCK
+       8815 | Midea Silicone Case 2           | Cases               |              0 | OUT OF STOCK
+       8166 | Midea Soft Drink                | Soft Drinks         |              0 | OUT OF STOCK
+       6871 | Midea Soft Drink 3              | Soft Drinks         |              0 | OUT OF STOCK
+       6984 | Midea Sunscreen                 | Sunscreen           |              0 | OUT OF STOCK
+       9021 | Midea Toiletrie Max             | Toiletries          |              0 | OUT OF STOCK
+       8123 | Midea Women Accessorie 2        | Women Accessories   |              0 | OUT OF STOCK
+       6476 | Nasco Air Conditioner XL        | Air Conditioners    |              0 | OUT OF STOCK
+       5588 | Nasco Baby Feeding Plus         | Baby Feeding        |              0 | OUT OF STOCK
+       8016 | Nasco Cooker Max                | Cookers             |              0 | OUT OF STOCK
+       6418 | Nasco Detergent                 | Detergents          |              0 | OUT OF STOCK
+       8140 | Nasco Diaper 3                  | Diapers             |              0 | OUT OF STOCK
+       7102 | Nasco Fan Max                   | Fans                |              0 | OUT OF STOCK
+       6239 | Nasco Feature Phone 3           | Feature Phones      |              0 | OUT OF STOCK
+       6624 | Nasco First Aid Plus            | First Aid           |              0 | OUT OF STOCK
+       5905 | Nasco Flour 3                   | Flour               |              0 | OUT OF STOCK
+       8826 | Nasco Kids Footwear Mini        | Kids Footwear       |              0 | OUT OF STOCK
+       6008 | Nasco Oil 3                     | Oil                 |              0 | OUT OF STOCK
+       6561 | Nasco Paper Good Max            | Paper Goods         |              0 | OUT OF STOCK
+       7419 | Nasco Power Bank 3              | Power Banks         |              0 | OUT OF STOCK
+       7604 | Nasco Refrigerator XL           | Refrigerators       |              0 | OUT OF STOCK
+       5793 | Nasco Rice 3                    | Rice                |              0 | OUT OF STOCK
+       6615 | Nasco Tea and Coffee Plus       | Tea and Coffee      |              0 | OUT OF STOCK
+       5579 | Nasco TV Accessorie 2           | TV Accessories      |              0 | OUT OF STOCK
+       8999 | Nasco VivoBook Lite             | Laptops             |              0 | OUT OF STOCK
+       7716 | Nasco Women Accessorie Mini     | Women Accessories   |              0 | OUT OF STOCK
+       6562 | Nasco Women Footwear Plus       | Women Footwear      |              0 | OUT OF STOCK
+       6213 | Nestle Air Conditioner 3        | Air Conditioners    |              0 | OUT OF STOCK
+       7213 | Nestle Blender Plus             | Blenders            |              0 | OUT OF STOCK
+       7204 | Nestle Feature Phone 2          | Feature Phones      |              0 | OUT OF STOCK
+       5080 | Nestle Flour Mini               | Flour               |              0 | OUT OF STOCK
+       6793 | Nestle Flour Plus               | Flour               |              0 | OUT OF STOCK
+       7482 | Nestle Haircare Max             | Haircare            |              0 | OUT OF STOCK
+       5501 | Nestle Iron 2                   | Irons               |              0 | OUT OF STOCK
+       8095 | Nestle Iron 2                   | Irons               |              0 | OUT OF STOCK
+       6234 | Nestle Oil 2                    | Oil                 |              0 | OUT OF STOCK
+       6844 | Nestle Oral Care Mini           | Oral Care           |              0 | OUT OF STOCK
+       7787 | Nestle Outdoor Toy XL           | Outdoor Toys        |              0 | OUT OF STOCK
+       8201 | Nestle Power Bank Lite          | Power Banks         |              0 | OUT OF STOCK
+       6045 | Nestle Refrigerator Mini        | Refrigerators       |              0 | OUT OF STOCK
+       7354 | Nestle Rice Mini                | Rice                |              0 | OUT OF STOCK
+       5511 | Nestle Shirt                    | Shirts              |              0 | OUT OF STOCK
+       5668 | Nestle Speaker Max              | Speakers            |              0 | OUT OF STOCK
+       8162 | Nestle Toiletrie XL             | Toiletries          |              0 | OUT OF STOCK
+       8086 | Nestle Trouser Plus             | Trousers            |              0 | OUT OF STOCK
+       7827 | Nestle TV Accessorie            | TV Accessories      |              0 | OUT OF STOCK
+       7814 | Nestle TV Accessorie 2          | TV Accessories      |              0 | OUT OF STOCK
+       8409 | Nestle Water XL                 | Water               |              0 | OUT OF STOCK
+       7673 | Nestle Women Bag 2              | Women Bags          |              0 | OUT OF STOCK
+       5093 | Nestle Women Bag 3              | Women Bags          |              0 | OUT OF STOCK
+       6882 | Nokia Baby Feeding Plus         | Baby Feeding        |              0 | OUT OF STOCK
+       7655 | Nokia Blender Max               | Blenders            |              0 | OUT OF STOCK
+       5130 | Nokia Desktop 3                 | Desktops            |              0 | OUT OF STOCK
+       7265 | Nokia Juice 3                   | Juices              |              0 | OUT OF STOCK
+       8256 | Nokia Juice Mini                | Juices              |              0 | OUT OF STOCK
+       5087 | Nokia Men Accessorie XL         | Men Accessories     |              0 | OUT OF STOCK
+       8849 | Nokia Microwave                 |                     |              0 | OUT OF STOCK
+       8965 | Nokia Smart TV Mini             | Smart TVs           |              0 | OUT OF STOCK
+       8153 | Nokia Sugar and Salt XL         | Sugar and Salt      |              0 | OUT OF STOCK
+       7830 | Nokia True Wirele Plus          | True Wireless       |              0 | OUT OF STOCK
+       7839 | Nokia TV Accessorie 3           | TV Accessories      |              0 | OUT OF STOCK
+       8646 | Nokia Washing Machine Mini      | Washing Machines    |              0 | OUT OF STOCK
+       6693 | Oraimo Diaper Lite              | Diapers             |              0 | OUT OF STOCK
+       6906 | Oraimo First Aid Plus           | First Aid           |              0 | OUT OF STOCK
+       8612 | Oraimo In-Ear XL                | In-Ear              |              0 | OUT OF STOCK
+       8669 | Oraimo Mice                     | Mice                |              0 | OUT OF STOCK
+       7099 | Oraimo Mice Max                 | Mice                |              0 | OUT OF STOCK
+       6862 | Oraimo Microwave Mini           |                     |              0 | OUT OF STOCK
+       5672 | Oraimo Washing Machine XL       | Washing Machines    |              0 | OUT OF STOCK
+       7309 | Pumpy Blender Max               | Blenders            |              0 | OUT OF STOCK
+       6599 | Pumpy First Aid Max             | First Aid           |              0 | OUT OF STOCK
+       8737 | Pumpy Flour 2                   | Flour               |              0 | OUT OF STOCK
+       6571 | Pumpy Flour Max                 | Flour               |              0 | OUT OF STOCK
+       6123 | Pumpy Keyboard                  | Keyboards           |              0 | OUT OF STOCK
+       5811 | Pumpy Laptop Bag 3              | Laptop Bags         |              0 | OUT OF STOCK
+       6341 | Pumpy Microwave 3               | Microwaves          |              0 | OUT OF STOCK
+       8267 | Pumpy Over-Ear Lite             | Over-Ear            |              0 | OUT OF STOCK
+       6105 | Pumpy Power Bank Mini           | Power Banks         |              0 | OUT OF STOCK
+       7012 | Pumpy Power Bank Plus           | Power Banks         |              0 | OUT OF STOCK
+       8446 | Pumpy Soundbar Lite             | Soundbars           |              0 | OUT OF STOCK
+       8681 | Pumpy Supplement Mini           | Supplements         |              0 | OUT OF STOCK
+       7370 | Pumpy Trouser XL                | Trousers            |              0 | OUT OF STOCK
+       8142 | Redmi Blender                   | Blenders            |              0 | OUT OF STOCK
+       8128 | Redmi Hot Mini                  | Smartphones         |              0 | OUT OF STOCK
+       7675 | Redmi In-Ear XL                 | In-Ear              |              0 | OUT OF STOCK
+       5161 | Redmi Juice Mini                | Juices              |              0 | OUT OF STOCK
+       8483 | Redmi Kids Clothing Plus        | Kids Clothing       |              0 | OUT OF STOCK
+       5723 | Redmi Mice Lite                 | Mice                |              0 | OUT OF STOCK
+       7467 | Redmi Mice XL                   | Mice                |              0 | OUT OF STOCK
+       5434 | Redmi Moisturiser XL            | Moisturisers        |              0 | OUT OF STOCK
+       7358 | Redmi Monitor Mini              | Monitors            |              0 | OUT OF STOCK
+       6408 | Redmi Water Plus                | Water               |              0 | OUT OF STOCK
+       8919 | Samsung Baby Care Mini          | Baby Care           |              0 | OUT OF STOCK
+       8716 | Samsung Blender 2               | Blenders            |              0 | OUT OF STOCK
+       5725 | Samsung Blender Lite            | Blenders            |              0 | OUT OF STOCK
+       5888 | Samsung Blender Max             | Blenders            |              0 | OUT OF STOCK
+       5110 | Samsung Blender Max             | Blenders            |              0 | OUT OF STOCK
+       5665 | Samsung Flour Max               |                     |              0 | OUT OF STOCK
+       8410 | Samsung In-Ear XL               | In-Ear              |              0 | OUT OF STOCK
+       7326 | Samsung Kettle                  | Kettles             |              0 | OUT OF STOCK
+       8192 | Samsung Kettle                  | Kettles             |              0 | OUT OF STOCK
+       7755 | Samsung Men Accessorie XL       | Men Accessories     |              0 | OUT OF STOCK
+       8694 | Samsung Men Accessorie XL       | Men Accessories     |              0 | OUT OF STOCK
+       5184 | Samsung Monitor XL              | Monitors            |              0 | OUT OF STOCK
+       5182 | Samsung Oral Care Mini          | Oral Care           |              0 | OUT OF STOCK
+       5062 | Samsung Power Bank              | Power Banks         |              0 | OUT OF STOCK
+       7456 | Samsung Power Bank 2            | Power Banks         |              0 | OUT OF STOCK
+       6864 | Samsung Power Bank XL           | Power Banks         |              0 | OUT OF STOCK
+       5330 | Samsung Shirt                   | Shirts              |              0 | OUT OF STOCK
+       6048 | Samsung Soft Drink Mini         | Soft Drinks         |              0 | OUT OF STOCK
+       6598 | Samsung Sunscreen XL            | Sunscreen           |              0 | OUT OF STOCK
+       6478 | Samsung Sunscreen XL            | Sunscreen           |              0 | OUT OF STOCK
+       7249 | Samsung Tea and Coffee 3        | Tea and Coffee      |              0 | OUT OF STOCK
+       5341 | Samsung Toiletrie Lite          | Toiletries          |              0 | OUT OF STOCK
+       8673 | Sunlight Baby Feeding Plus      | Baby Feeding        |              0 | OUT OF STOCK
+       6749 | Sunlight Blender Max            | Blenders            |              0 | OUT OF STOCK
+       7337 | Sunlight Cooker                 | Cookers             |              0 | OUT OF STOCK
+       6391 | Sunlight Desktop XL             | Desktops            |              0 | OUT OF STOCK
+       5018 | Sunlight Diaper 3               | Diapers             |              0 | OUT OF STOCK
+       5766 | Sunlight Educational Toy Max    | Educational Toys    |              0 | OUT OF STOCK
+       7514 | Sunlight Feature Phone Lite     | Feature Phones      |              0 | OUT OF STOCK
+       6597 | Sunlight Iron 2                 | Irons               |              0 | OUT OF STOCK
+       8413 | Sunlight Kids Footwear Max      | Kids Footwear       |              0 | OUT OF STOCK
+       6113 | Sunlight Kids Footwear Mini     | Kids Footwear       |              0 | OUT OF STOCK
+       5262 | Sunlight Mice Lite              | Mice                |              0 | OUT OF STOCK
+       8236 | Sunlight Microwave Lite         | Microwaves          |              0 | OUT OF STOCK
+       6373 | Sunlight Soundbar Lite          | Soundbars           |              0 | OUT OF STOCK
+       7997 | Sunlight Soundbar Mini          | Soundbars           |              0 | OUT OF STOCK
+       7433 | Sunlight Sunscreen              | Sunscreen           |              0 | OUT OF STOCK
+       8560 | Sunlight Tea and Coffee         | Tea and Coffee      |              0 | OUT OF STOCK
+       6646 | Sunlight Toiletrie 3            | Toiletries          |              0 | OUT OF STOCK
+       8164 | Tecno Baby Care Mini            |                     |              0 | OUT OF STOCK
+       8031 | Tecno Desktop                   | Desktops            |              0 | OUT OF STOCK
+       8988 | Tecno Diaper 3                  | Diapers             |              0 | OUT OF STOCK
+       5559 | Tecno Educational Toy Plus      | Educational Toys    |              0 | OUT OF STOCK
+       5051 | Tecno In-Ear 3                  | In-Ear              |              0 | OUT OF STOCK
+       5567 | Tecno Keyboard 3                | Keyboards           |              0 | OUT OF STOCK
+       5982 | Tecno Kids Clothing 3           | Kids Clothing       |              0 | OUT OF STOCK
+       5089 | Tecno Kids Clothing Plus        | Kids Clothing       |              0 | OUT OF STOCK
+       6987 | Tecno Oral Care Max             | Oral Care           |              0 | OUT OF STOCK
+       6516 | Tecno Rice Lite                 | Rice                |              0 | OUT OF STOCK
+       8202 | Tecno Screen Protector          | Screen Protectors   |              0 | OUT OF STOCK
+       8628 | Tecno Shirt Lite                | Shirts              |              0 | OUT OF STOCK
+       6142 | Tecno Shirt Max                 | Shirts              |              0 | OUT OF STOCK
+       6685 | Tecno Soft Drink 3              | Soft Drinks         |              0 | OUT OF STOCK
+       8468 | Tecno Soundbar                  | Soundbars           |              0 | OUT OF STOCK
+       5288 | Tecno Tea and Coffee Plus       | Tea and Coffee      |              0 | OUT OF STOCK
+       7441 | Unilever Cooker Mini            | Cookers             |              0 | OUT OF STOCK
+       7359 | Unilever Disinfectant           | Disinfectants       |              0 | OUT OF STOCK
+       7759 | Unilever Disinfectant Lite      | Disinfectants       |              0 | OUT OF STOCK
+       5880 | Unilever Dresse Mini            | Dresses             |              0 | OUT OF STOCK
+       9007 | Unilever Educational Toy        | Educational Toys    |              0 | OUT OF STOCK
+       8145 | Unilever Educational Toy XL     | Educational Toys    |              0 | OUT OF STOCK
+       7793 | Unilever Fan Mini               | Fans                |              0 | OUT OF STOCK
+       7312 | Unilever Feature Phone Max      | Feature Phones      |              0 | OUT OF STOCK
+       5125 | Unilever First Aid XL           | First Aid           |              0 | OUT OF STOCK
+       7321 | Unilever Keyboard Lite          | Keyboards           |              0 | OUT OF STOCK
+       5773 | Unilever Kids Clothing          | Kids Clothing       |              0 | OUT OF STOCK
+       8231 | Unilever Outdoor Toy 2          | Outdoor Toys        |              0 | OUT OF STOCK
+       8061 | Unilever Over-Ear Max           | Over-Ear            |              0 | OUT OF STOCK
+       6154 | Unilever Refrigerator Plus      | Refrigerators       |              0 | OUT OF STOCK
+       8611 | Unilever Silicone Case          | Cases               |              0 | OUT OF STOCK
+       8308 | Unilever Trouser Mini           | Trousers            |              0 | OUT OF STOCK
+       8097 | Unilever Water                  | Water               |              0 | OUT OF STOCK
+       8871 | Voltic Detergent Lite           | Detergents          |              0 | OUT OF STOCK
+       7489 | Voltic Educational Toy Plus     | Educational Toys    |              0 | OUT OF STOCK
+       7921 | Voltic Flour 3                  | Flour               |              0 | OUT OF STOCK
+       6822 | Voltic Haircare Lite            | Haircare            |              0 | OUT OF STOCK
+       7128 | Voltic In-Ear Mini              | In-Ear              |              0 | OUT OF STOCK
+       7281 | Voltic Power Bank Mini          | Power Banks         |              0 | OUT OF STOCK
+       6052 | Voltic Soft Drink Lite          | Soft Drinks         |              0 | OUT OF STOCK
+       8636 | Voltic Speaker 2                | Speakers            |              0 | OUT OF STOCK
+       6457 | Voltic Speaker 2                | Speakers            |              0 | OUT OF STOCK
+       8984 | Voltic TV Accessorie Max        | TV Accessories      |              0 | OUT OF STOCK
+       5787 | Voltic Washing Machine Plus     | Washing Machines    |              0 | OUT OF STOCK
+       7382 | Voltic Women Bag Mini           | Women Bags          |              0 | OUT OF STOCK
+       8751 | Xiaomi Baby Care                | Baby Care           |              0 | OUT OF STOCK
+       5355 | Xiaomi Baby Care 2              | Baby Care           |              0 | OUT OF STOCK
+       7322 | Xiaomi Fan Lite                 | Fans                |              0 | OUT OF STOCK
+       7389 | Xiaomi Feature Phone Lite       | Feature Phones      |              0 | OUT OF STOCK
+       6326 | Xiaomi Flour Max                | Flour               |              0 | OUT OF STOCK
+       7706 | Xiaomi In-Ear Plus              | In-Ear              |              0 | OUT OF STOCK
+       8227 | Xiaomi Iron                     | Irons               |              0 | OUT OF STOCK
+       6415 | Xiaomi Keyboard Max             | Keyboards           |              0 | OUT OF STOCK
+       8776 | Xiaomi Kids Clothing            | Kids Clothing       |              0 | OUT OF STOCK
+       7564 | Xiaomi Paper Good               | Paper Goods         |              0 | OUT OF STOCK
+       7298 | Xiaomi Pro 2                    | Smartphones         |              0 | OUT OF STOCK
+       8399 | Xiaomi Refrigerator Plus        | Refrigerators       |              0 | OUT OF STOCK
+       8085 | Xiaomi Rice XL                  | Rice                |              0 | OUT OF STOCK
+       7544 | Xiaomi Soft Drink 2             | Soft Drinks         |              0 | OUT OF STOCK
+       6547 | Xiaomi Sugar and Salt Mini      | Sugar and Salt      |              0 | OUT OF STOCK
+       7846 | Xiaomi Tea and Coffee Lite      | Tea and Coffee      |              0 | OUT OF STOCK
+       7636 | Xiaomi USB-C Cable Lite         | Chargers            |              0 | OUT OF STOCK
+       6956 | Xiaomi Water 3                  | Water               |              0 | OUT OF STOCK
+       7826 | Yamaha Baby Care 3              | Baby Care           |              0 | OUT OF STOCK
+       7450 | Yamaha Blender Lite             | Blenders            |              0 | OUT OF STOCK
+       7600 | Yamaha Clear Case 3             | Cases               |              0 | OUT OF STOCK
+       7187 | Yamaha First Aid                | First Aid           |              0 | OUT OF STOCK
+       5459 | Yamaha Haircare 3               | Haircare            |              0 | OUT OF STOCK
+       9015 | Yamaha Iron XL                  | Irons               |              0 | OUT OF STOCK
+       8953 | Yamaha Juice Mini               | Juices              |              0 | OUT OF STOCK
+       6041 | Yamaha Keyboard                 | Keyboards           |              0 | OUT OF STOCK
+       7707 | Yamaha Kids Footwear 3          | Kids Footwear       |              0 | OUT OF STOCK
+       8350 | Yamaha Men Accessorie Lite      | Men Accessories     |              0 | OUT OF STOCK
+       6777 | Yamaha Oral Care 2              | Oral Care           |              0 | OUT OF STOCK
+       8926 | Yamaha Oral Care 3              | Oral Care           |              0 | OUT OF STOCK
+       7872 | Yamaha Paper Good XL            | Paper Goods         |              0 | OUT OF STOCK
+       7870 | Yamaha Refrigerator Lite        | Refrigerators       |              0 | OUT OF STOCK
+       7411 | Yamaha Refrigerator Lite        | Refrigerators       |              0 | OUT OF STOCK
+       6220 | Yamaha Shirt                    | Shirts              |              0 | OUT OF STOCK
+       7199 | Yamaha True Wirele Mini         | True Wireless       |              0 | OUT OF STOCK
+       7335 | Zeepay Air Conditioner Plus     | Air Conditioners    |              0 | OUT OF STOCK
+       6904 | Zeepay Desktop Lite             | Desktops            |              0 | OUT OF STOCK
+       8689 | Zeepay Educational Toy Max      | Educational Toys    |              0 | OUT OF STOCK
+       8405 | Zeepay Educational Toy XL       | Educational Toys    |              0 | OUT OF STOCK
+       6823 | Zeepay Flour Plus               | Flour               |              0 | OUT OF STOCK
+       5275 | Zeepay Kettle XL                | Kettles             |              0 | OUT OF STOCK
+       6083 | Zeepay Kids Clothing Plus       | Kids Clothing       |              0 | OUT OF STOCK
+       6813 | Zeepay Men Accessorie 3         | Men Accessories     |              0 | OUT OF STOCK
+       6653 | Zeepay Mice Mini                | Mice                |              0 | OUT OF STOCK
+       7606 | Zeepay Oil Lite                 | Oil                 |              0 | OUT OF STOCK
+       5320 | Zeepay Paper Good XL            | Paper Goods         |              0 | OUT OF STOCK
+       5141 | Zeepay Power Bank               | Power Banks         |              0 | OUT OF STOCK
+       7945 | Zeepay Screen Protector XL      | Screen Protectors   |              0 | OUT OF STOCK
+       7130 | Zeepay Soundbar Max             | Soundbars           |              0 | OUT OF STOCK
+       5371 | Zeepay Tea and Coffee           | Tea and Coffee      |              0 | OUT OF STOCK
+       7499 | Zeepay Tea and Coffee Max       | Tea and Coffee      |              0 | OUT OF STOCK
+       6659 | Zeepay TV Accessorie 2          | TV Accessories      |              0 | OUT OF STOCK
+       6675 | Zeepay Water XL                 | Water               |              0 | OUT OF STOCK
+       7262 | Acer Baby Feeding Mini          | Baby Feeding        |              1 | LOW STOCK
+       5121 | Acer Detergent Plus             | Detergents          |              1 | LOW STOCK
+       6572 | Acer Fan Lite                   | Fans                |              1 | LOW STOCK
+       6674 | Acer Kids Footwear Max          | Kids Footwear       |              1 | LOW STOCK
+       6454 | Acer Microwave Max              | Microwaves          |              1 | LOW STOCK
+       6431 | Acer Oral Care 2                | Oral Care           |              1 | LOW STOCK
+       7895 | Acer Outdoor Toy 3              | Outdoor Toys        |              1 | LOW STOCK
+       7178 | Acer Shirt XL                   | Shirts              |              1 | LOW STOCK
+       7038 | Acer Speaker 2                  | Speakers            |              1 | LOW STOCK
+       5829 | Anker Diaper Lite               | Diapers             |              1 | LOW STOCK
+       6278 | Anker Disinfectant 2            | Disinfectants       |              1 | LOW STOCK
+       5549 | Anker Dresse 2                  | Dresses             |              1 | LOW STOCK
+       7661 | Anker Educational Toy Lite      | Educational Toys    |              1 | LOW STOCK
+       6260 | Anker IdeaPad Max               | Laptops             |              1 | LOW STOCK
+       7753 | Anker Kids Clothing             | Kids Clothing       |              1 | LOW STOCK
+       8877 | Anker Monitor 3                 | Monitors            |              1 | LOW STOCK
+       7717 | Anker Oral Care                 | Oral Care           |              1 | LOW STOCK
+       5340 | Anker Outdoor Toy Lite          | Outdoor Toys        |              1 | LOW STOCK
+       6716 | Anker True Wirele Plus          | True Wireless       |              1 | LOW STOCK
+       7114 | Anker Water Lite                | Water               |              1 | LOW STOCK
+       6828 | Anker Women Footwear 3          | Women Footwear      |              1 | LOW STOCK
+       6323 | Asus Cooker Max                 | Cookers             |              1 | LOW STOCK
+       6493 | Asus Flour Lite                 | Flour               |              1 | LOW STOCK
+       6292 | Asus In-Ear 2                   | In-Ear              |              1 | LOW STOCK
+       8813 | Asus Mice Mini                  | Mice                |              1 | LOW STOCK
+       6015 | Asus Speaker Lite               | Speakers            |              1 | LOW STOCK
+       8807 | Asus Supplement 2               | Supplements         |              1 | LOW STOCK
+       7963 | Binatone Kids Clothing Mini     | Kids Clothing       |              1 | LOW STOCK
+       6462 | Binatone Kids Footwear XL       | Kids Footwear       |              1 | LOW STOCK
+       8944 | Binatone Paper Good             | Paper Goods         |              1 | LOW STOCK
+       5291 | Binatone Women Bag Plus         | Women Bags          |              1 | LOW STOCK
+       7808 | Bruhm Blender Mini              | Blenders            |              1 | LOW STOCK
+       6442 | Bruhm Camon                     | Smartphones         |              1 | LOW STOCK
+       6537 | Bruhm Disinfectant Max          | Disinfectants       |              1 | LOW STOCK
+       6355 | Bruhm Dresse                    | Dresses             |              1 | LOW STOCK
+       8864 | Bruhm Kettle Plus               | Kettles             |              1 | LOW STOCK
+       8100 | Bruhm Keyboard Max              | Keyboards           |              1 | LOW STOCK
+       5462 | Bruhm Laptop Bag 2              | Laptop Bags         |              1 | LOW STOCK
+       5358 | Bruhm Sunscreen Mini            | Sunscreen           |              1 | LOW STOCK
+       6964 | Bruhm Trouser Max               | Trousers            |              1 | LOW STOCK
+       9008 | Bruhm Water Mini                | Water               |              1 | LOW STOCK
+       8765 | Bruhm Women Bag Mini            | Women Bags          |              1 | LOW STOCK
+       6620 | Dell Diaper Max                 | Diapers             |              1 | LOW STOCK
+       5114 | Dell Dresse                     | Dresses             |              1 | LOW STOCK
+       5642 | Dell In-Ear                     | In-Ear              |              1 | LOW STOCK
+       5902 | Dell Keyboard XL                | Keyboards           |              1 | LOW STOCK
+       5328 | Dell Kids Footwear Max          | Kids Footwear       |              1 | LOW STOCK
+       8741 | Dell Kids Footwear Mini         | Kids Footwear       |              1 | LOW STOCK
+       6696 | Dell Refrigerator 3             | Refrigerators       |              1 | LOW STOCK
+       7071 | Dell Shirt Mini                 | Shirts              |              1 | LOW STOCK
+       5166 | Dell Tea and Coffee Plus        | Tea and Coffee      |              1 | LOW STOCK
+       7058 | Dell Women Bag Lite             | Women Bags          |              1 | LOW STOCK
+       6541 | Fanmilk Baby Feeding Mini       | Baby Feeding        |              1 | LOW STOCK
+       5960 | Fanmilk Kettle Mini             | Kettles             |              1 | LOW STOCK
+       5495 | Fanmilk Oil 3                   | Oil                 |              1 | LOW STOCK
+       7131 | Fanmilk Shirt 3                 | Shirts              |              1 | LOW STOCK
+       7853 | Fanmilk Smart TV Lite           | Smart TVs           |              1 | LOW STOCK
+       6161 | Fanmilk Sunscreen Lite          | Sunscreen           |              1 | LOW STOCK
+       6951 | Fanmilk Supplement Lite         | Supplements         |              1 | LOW STOCK
+       5706 | Fanmilk Tea and Coffee Mini     | Tea and Coffee      |              1 | LOW STOCK
+       6872 | Fanmilk True Wirele 2           | True Wireless       |              1 | LOW STOCK
+       7729 | Frytol Cooker                   | Cookers             |              1 | LOW STOCK
+       6004 | Frytol Detergent Mini           | Detergents          |              1 | LOW STOCK
+       6001 | Frytol Dresse Max               | Dresses             |              1 | LOW STOCK
+       6343 | Frytol In-Ear                   | In-Ear              |              1 | LOW STOCK
+       7666 | Frytol Juice Lite               | Juices              |              1 | LOW STOCK
+       6588 | Frytol Microwave 3              | Microwaves          |              1 | LOW STOCK
+       7747 | Frytol Microwave Lite           | Microwaves          |              1 | LOW STOCK
+       5146 | Frytol Silicone Case            | Cases               |              1 | LOW STOCK
+       7381 | Frytol Sugar and Salt Mini      | Sugar and Salt      |              1 | LOW STOCK
+       9000 | Frytol Women Footwear Mini      | Women Footwear      |              1 | LOW STOCK
+       6912 | Gino Diaper 3                   | Diapers             |              1 | LOW STOCK
+       8814 | Gino Haircare 2                 | Haircare            |              1 | LOW STOCK
+       6480 | Gino IdeaPad XL                 | Laptops             |              1 | LOW STOCK
+       5809 | Gino Supplement Max             | Supplements         |              1 | LOW STOCK
+       7316 | Gino Women Footwear Lite        | Women Footwear      |              1 | LOW STOCK
+       5652 | Hisense Baby Feeding 2          | Baby Feeding        |              1 | LOW STOCK
+       6718 | Hisense Blender XL              | Blenders            |              1 | LOW STOCK
+       5171 | Hisense Feature Phone 3         | Feature Phones      |              1 | LOW STOCK
+       6304 | Hisense Kettle Plus             | Kettles             |              1 | LOW STOCK
+       7060 | Hisense Kids Clothing Lite      | Kids Clothing       |              1 | LOW STOCK
+       5873 | Hisense Men Footwear Plus       | Men Footwear        |              1 | LOW STOCK
+       6441 | Hisense Soundbar Max            | Soundbars           |              1 | LOW STOCK
+       8299 | Hisense Speaker Mini            | Speakers            |              1 | LOW STOCK
+       6086 | Hisense Washing Machine         | Washing Machines    |              1 | LOW STOCK
+       6895 | Hisense Water 3                 | Water               |              1 | LOW STOCK
+       6024 | Hisense Women Footwear 2        | Women Footwear      |              1 | LOW STOCK
+       5084 | HP Clear Case Max               | Cases               |              1 | LOW STOCK
+       5565 | HP Diaper Max                   | Diapers             |              1 | LOW STOCK
+       8045 | HP Flour Lite                   | Flour               |              1 | LOW STOCK
+       8333 | HP Men Accessorie               | Men Accessories     |              1 | LOW STOCK
+       6922 | HP Mice XL                      | Mice                |              1 | LOW STOCK
+       7837 | HP ProBook Max                  | Laptops             |              1 | LOW STOCK
+       8479 | HP Rice                         | Rice                |              1 | LOW STOCK
+       9020 | HP Women Bag Mini               | Women Bags          |              1 | LOW STOCK
+       6151 | Ideal Diaper Max                | Diapers             |              1 | LOW STOCK
+       6711 | Ideal Educational Toy Max       | Educational Toys    |              1 | LOW STOCK
+       8379 | Ideal Kettle XL                 | Kettles             |              1 | LOW STOCK
+       5572 | Ideal Keyboard 3                | Keyboards           |              1 | LOW STOCK
+       5925 | Ideal Keyboard Lite             | Keyboards           |              1 | LOW STOCK
+       7153 | Ideal Men Footwear Plus         | Men Footwear        |              1 | LOW STOCK
+       5228 | Ideal Screen Protector Plus     | Screen Protectors   |              1 | LOW STOCK
+       6521 | Ideal Speaker Mini              | Speakers            |              1 | LOW STOCK
+       5564 | Ideal Tea and Coffee 3          | Tea and Coffee      |              1 | LOW STOCK
+       6401 | Ideal Tea and Coffee Plus       | Tea and Coffee      |              1 | LOW STOCK
+       7270 | Ideal Washing Machine XL        | Washing Machines    |              1 | LOW STOCK
+       5623 | Ideal Women Footwear 2          | Women Footwear      |              1 | LOW STOCK
+       5696 | Infinix Iron Max                | Irons               |              1 | LOW STOCK
+       8349 | Infinix Paper Good XL           | Paper Goods         |              1 | LOW STOCK
+       8130 | Infinix Power Bank              | Power Banks         |              1 | LOW STOCK
+       8846 | Infinix Soft Drink 2            | Soft Drinks         |              1 | LOW STOCK
+       8382 | Infinix Toiletrie Mini          | Toiletries          |              1 | LOW STOCK
+       8200 | Itel Detergent Mini             | Detergents          |              1 | LOW STOCK
+       5186 | Itel Dresse Plus                | Dresses             |              1 | LOW STOCK
+       7961 | Itel In-Ear                     | In-Ear              |              1 | LOW STOCK
+       8760 | Itel Oil Plus                   | Oil                 |              1 | LOW STOCK
+       5023 | Itel Soft Drink 2               | Soft Drinks         |              1 | LOW STOCK
+       8421 | Itel Toiletrie                  | Toiletries          |              1 | LOW STOCK
+       7055 | Itel Women Footwear XL          | Women Footwear      |              1 | LOW STOCK
+       5431 | JBL Car Charger XL              | Chargers            |              1 | LOW STOCK
+       5200 | JBL Fan Max                     | Fans                |              1 | LOW STOCK
+       5149 | JBL Feature Phone 3             | Feature Phones      |              1 | LOW STOCK
+       6887 | JBL Juice Max                   | Juices              |              1 | LOW STOCK
+       5939 | JBL Kids Footwear 3             | Kids Footwear       |              1 | LOW STOCK
+       6908 | JBL Laptop Bag Max              | Laptop Bags         |              1 | LOW STOCK
+       5269 | JBL Men Footwear                | Men Footwear        |              1 | LOW STOCK
+       7051 | JBL Rice XL                     | Rice                |              1 | LOW STOCK
+       7652 | JBL Rugged Case Lite            | Cases               |              1 | LOW STOCK
+       8718 | JBL Sugar and Salt 3            | Sugar and Salt      |              1 | LOW STOCK
+       8943 | JBL Washing Machine Mini        | Washing Machines    |              1 | LOW STOCK
+       8858 | Kasapreko Desktop 2             | Desktops            |              1 | LOW STOCK
+       7082 | Kasapreko Diaper 3              | Diapers             |              1 | LOW STOCK
+       6337 | Kasapreko Over-Ear Max          | Over-Ear            |              1 | LOW STOCK
+       5799 | Kasapreko Tea and Coffee        | Tea and Coffee      |              1 | LOW STOCK
+       6058 | Kasapreko True Wirele 2         | True Wireless       |              1 | LOW STOCK
+       7124 | Kiwi Detergent Mini             | Detergents          |              1 | LOW STOCK
+       6033 | Kiwi Disinfectant 3             | Disinfectants       |              1 | LOW STOCK
+       6387 | Kiwi Feature Phone Plus         | Feature Phones      |              1 | LOW STOCK
+       5069 | Kiwi Haircare Mini              | Haircare            |              1 | LOW STOCK
+       7311 | Kiwi Iron Mini                  | Irons               |              1 | LOW STOCK
+       8872 | Kiwi Kids Footwear 3            | Kids Footwear       |              1 | LOW STOCK
+       5760 | Kiwi Microwave Mini             | Microwaves          |              1 | LOW STOCK
+       8194 | Kiwi Smart TV 2                 | Smart TVs           |              1 | LOW STOCK
+       7465 | Lenovo Blender Lite             |                     |              1 | LOW STOCK
+       6519 | Lenovo Fan 2                    | Fans                |              1 | LOW STOCK
+       5486 | Lenovo Flour                    | Flour               |              1 | LOW STOCK
+       5264 | Lenovo Over-Ear                 | Over-Ear            |              1 | LOW STOCK
+       6707 | Lenovo Shirt Lite               | Shirts              |              1 | LOW STOCK
+       5054 | Lenovo Soundbar Lite            | Soundbars           |              1 | LOW STOCK
+       5365 | Lenovo Toiletrie Mini           | Toiletries          |              1 | LOW STOCK
+       7619 | Lenovo Women Accessorie Mini    | Women Accessories   |              1 | LOW STOCK
+       5970 | Lenovo Women Footwear           | Women Footwear      |              1 | LOW STOCK
+       8063 | Lenovo Women Footwear Max       | Women Footwear      |              1 | LOW STOCK
+       7145 | LG Haircare XL                  | Haircare            |              1 | LOW STOCK
+       9019 | LG Haircare XL                  | Haircare            |              1 | LOW STOCK
+       8734 | LG Kids Footwear Max            | Kids Footwear       |              1 | LOW STOCK
+       7006 | LG Men Footwear 2               | Men Footwear        |              1 | LOW STOCK
+       7640 | LG Screen Protector 3           | Screen Protectors   |              1 | LOW STOCK
+       7416 | LG Smart TV Max                 | Smart TVs           |              1 | LOW STOCK
+       6398 | Melcom Feature Phone 2          | Feature Phones      |              1 | LOW STOCK
+       5144 | Melcom In-Ear 3                 | In-Ear              |              1 | LOW STOCK
+       7968 | Melcom Monitor XL               | Monitors            |              1 | LOW STOCK
+       8723 | Melcom Oil                      | Oil                 |              1 | LOW STOCK
+       7757 | Melcom Oral Care 3              | Oral Care           |              1 | LOW STOCK
+       7494 | Melcom Speaker                  | Speakers            |              1 | LOW STOCK
+       5527 | Melcom Supplement               | Supplements         |              1 | LOW STOCK
+       7140 | Melcom True Wirele Mini         | True Wireless       |              1 | LOW STOCK
+       7457 | Melcom Washing Machine 3        | Washing Machines    |              1 | LOW STOCK
+       5229 | Melcom Washing Machine Mini     | Washing Machines    |              1 | LOW STOCK
+       7343 | Melcom Women Bag Mini           | Women Bags          |              1 | LOW STOCK
+       5785 | Midea Blender Lite              | Blenders            |              1 | LOW STOCK
+       7785 | Midea Fan 2                     | Fans                |              1 | LOW STOCK
+       9009 | Midea Kids Clothing Max         | Kids Clothing       |              1 | LOW STOCK
+       6738 | Midea Men Accessorie 3          | Men Accessories     |              1 | LOW STOCK
+       6812 | Midea Oral Care Mini            | Oral Care           |              1 | LOW STOCK
+       6215 | Midea Paper Good 3              | Paper Goods         |              1 | LOW STOCK
+       8557 | Midea Rugged Case 2             | Cases               |              1 | LOW STOCK
+       5376 | Midea Wall Adapter Plus         | Chargers            |              1 | LOW STOCK
+       7925 | Midea Women Footwear Mini       | Women Footwear      |              1 | LOW STOCK
+       5550 | Nasco Men Accessorie 2          | Men Accessories     |              1 | LOW STOCK
+       7001 | Nasco Moisturiser Mini          | Moisturisers        |              1 | LOW STOCK
+       8693 | Nasco Neo 3                     | Smartphones         |              1 | LOW STOCK
+       7327 | Nasco Trouser 3                 | Trousers            |              1 | LOW STOCK
+       7620 | Nasco Women Bag 3               | Women Bags          |              1 | LOW STOCK
+       5233 | Nasco Women Footwear 3          | Women Footwear      |              1 | LOW STOCK
+       7572 | Nestle Baby Care 2              | Baby Care           |              1 | LOW STOCK
+       7889 | Nestle Diaper 3                 | Diapers             |              1 | LOW STOCK
+       8688 | Nestle Diaper Mini              | Diapers             |              1 | LOW STOCK
+       5414 | Nestle Juice Max                | Juices              |              1 | LOW STOCK
+       7144 | Nestle Mice                     | Mice                |              1 | LOW STOCK
+       5281 | Nestle Microwave                | Microwaves          |              1 | LOW STOCK
+       7873 | Nestle Oil                      | Oil                 |              1 | LOW STOCK
+       6166 | Nestle Outdoor Toy Lite         | Outdoor Toys        |              1 | LOW STOCK
+       6333 | Nestle Speaker 3                | Speakers            |              1 | LOW STOCK
+       7366 | Nestle Sugar and Salt Lite      | Sugar and Salt      |              1 | LOW STOCK
+       8472 | Nestle Sugar and Salt Lite      | Sugar and Salt      |              1 | LOW STOCK
+       6774 | Nestle Sunscreen Max            | Sunscreen           |              1 | LOW STOCK
+       5134 | Nestle TV Accessorie 2          | TV Accessories      |              1 | LOW STOCK
+       6455 | Nestle Water 2                  | Water               |              1 | LOW STOCK
+       8824 | Nokia Disinfectant 3            | Disinfectants       |              1 | LOW STOCK
+       7939 | Nokia Haircare Mini             | Haircare            |              1 | LOW STOCK
+       7975 | Nokia Screen Protector Mini     | Screen Protectors   |              1 | LOW STOCK
+       5678 | Nokia Trouser XL                | Trousers            |              1 | LOW STOCK
+       8297 | Nokia VivoBook Max              | Laptops             |              1 | LOW STOCK
+       7637 | Oraimo Aspire XL                | Laptops             |              1 | LOW STOCK
+       8889 | Oraimo Fan XL                   | Fans                |              1 | LOW STOCK
+       8434 | Oraimo Kids Clothing Lite       | Kids Clothing       |              1 | LOW STOCK
+       8873 | Oraimo Smart TV 3               | Smart TVs           |              1 | LOW STOCK
+       6232 | Oraimo Sunscreen Lite           | Sunscreen           |              1 | LOW STOCK
+       5714 | Pumpy Baby Care 2               | Baby Care           |              1 | LOW STOCK
+       8015 | Pumpy Clear Case 3              | Cases               |              1 | LOW STOCK
+       5828 | Pumpy Cooker 2                  | Cookers             |              1 | LOW STOCK
+       6975 | Pumpy Educational Toy           | Educational Toys    |              1 | LOW STOCK
+       5972 | Pumpy Speaker Mini              | Speakers            |              1 | LOW STOCK
+       5641 | Pumpy True Wirele Max           | True Wireless       |              1 | LOW STOCK
+       7028 | Pumpy Women Accessorie Max      | Women Accessories   |              1 | LOW STOCK
+       8528 | Pumpy Women Footwear Max        | Women Footwear      |              1 | LOW STOCK
+       8523 | Redmi Kettle Lite               | Kettles             |              1 | LOW STOCK
+       5153 | Redmi Keyboard Mini             | Keyboards           |              1 | LOW STOCK
+       6622 | Redmi Rice Lite                 | Rice                |              1 | LOW STOCK
+       8782 | Redmi Rice Mini                 | Rice                |              1 | LOW STOCK
+       7259 | Redmi Toiletrie XL              | Toiletries          |              1 | LOW STOCK
+       8080 | Samsung Feature Phone Mini      | Feature Phones      |              1 | LOW STOCK
+       7831 | Samsung Haircare Max            | Haircare            |              1 | LOW STOCK
+       5253 | Samsung Kettle Mini             | Kettles             |              1 | LOW STOCK
+       7592 | Samsung Rice XL                 | Rice                |              1 | LOW STOCK
+       6459 | Samsung Screen Protector XL     | Screen Protectors   |              1 | LOW STOCK
+       5961 | Samsung Shirt                   | Shirts              |              1 | LOW STOCK
+       7842 | Samsung Silicone Case           | Cases               |              1 | LOW STOCK
+       7646 | Samsung Tea and Coffee Lite     | Tea and Coffee      |              1 | LOW STOCK
+       5117 | Sunlight Disinfectant Max       | Disinfectants       |              1 | LOW STOCK
+       5324 | Sunlight Kids Clothing Max      | Kids Clothing       |              1 | LOW STOCK
+       7690 | Sunlight Outdoor Toy Lite       | Outdoor Toys        |              1 | LOW STOCK
+       7822 | Sunlight Shirt 3                | Shirts              |              1 | LOW STOCK
+       5278 | Sunlight Shirt Max              | Shirts              |              1 | LOW STOCK
+       5206 | Sunlight Toiletrie Max          | Toiletries          |              1 | LOW STOCK
+       6549 | Tecno Baby Feeding Mini         | Baby Feeding        |              1 | LOW STOCK
+       8549 | Tecno Moisturiser 2             |                     |              1 | LOW STOCK
+       8977 | Tecno Pro Plus                  | Smartphones         |              1 | LOW STOCK
+       5847 | Tecno Screen Protector Mini     | Screen Protectors   |              1 | LOW STOCK
+       7579 | Tecno Smart TV 2                | Smart TVs           |              1 | LOW STOCK
+       8291 | Tecno Smart TV Plus             | Smart TVs           |              1 | LOW STOCK
+       5968 | Tecno Speaker Plus              | Speakers            |              1 | LOW STOCK
+       6722 | Tecno Women Bag 2               | Women Bags          |              1 | LOW STOCK
+       6377 | Unilever Air Conditioner 2      | Air Conditioners    |              1 | LOW STOCK
+       6150 | Unilever Blender Mini           | Blenders            |              1 | LOW STOCK
+       6238 | Unilever Dresse 3               | Dresses             |              1 | LOW STOCK
+       8793 | Unilever Fan Plus               | Fans                |              1 | LOW STOCK
+       6030 | Unilever Microwave 2            | Microwaves          |              1 | LOW STOCK
+       7016 | Unilever Paper Good XL          | Paper Goods         |              1 | LOW STOCK
+       8402 | Unilever Soundbar               | Soundbars           |              1 | LOW STOCK
+       7648 | Unilever TV Accessorie          | TV Accessories      |              1 | LOW STOCK
+       6741 | Unilever Water 2                | Water               |              1 | LOW STOCK
+       7374 | Unilever Women Footwear         | Women Footwear      |              1 | LOW STOCK
+       7170 | Voltic Diaper 3                 | Diapers             |              1 | LOW STOCK
+       5700 | Voltic Disinfectant Max         | Disinfectants       |              1 | LOW STOCK
+       5290 | Voltic Feature Phone Lite       | Feature Phones      |              1 | LOW STOCK
+       8250 | Voltic Feature Phone Max        | Feature Phones      |              1 | LOW STOCK
+       8415 | Voltic Feature Phone Mini       | Feature Phones      |              1 | LOW STOCK
+       7596 | Voltic First Aid                | First Aid           |              1 | LOW STOCK
+       7030 | Voltic Iron 3                   | Irons               |              1 | LOW STOCK
+       7630 | Voltic Juice 3                  | Juices              |              1 | LOW STOCK
+       6832 | Voltic Kids Clothing Max        | Kids Clothing       |              1 | LOW STOCK
+       5660 | Voltic Moisturiser Lite         | Moisturisers        |              1 | LOW STOCK
+       8779 | Voltic Over-Ear Max             | Over-Ear            |              1 | LOW STOCK
+       5682 | Voltic Power Bank XL            | Power Banks         |              1 | LOW STOCK
+       7519 | Xiaomi Blender Plus             | Blenders            |              1 | LOW STOCK
+       6576 | Xiaomi Cooker Mini              | Cookers             |              1 | LOW STOCK
+       5872 | Xiaomi In-Ear 3                 | In-Ear              |              1 | LOW STOCK
+       7010 | Xiaomi In-Ear 3                 | In-Ear              |              1 | LOW STOCK
+       8702 | Xiaomi Monitor 2                | Monitors            |              1 | LOW STOCK
+       8026 | Xiaomi Oral Care Mini           | Oral Care           |              1 | LOW STOCK
+       7471 | Xiaomi Paper Good Plus          | Paper Goods         |              1 | LOW STOCK
+       6427 | Xiaomi Refrigerator 3           | Refrigerators       |              1 | LOW STOCK
+       8616 | Xiaomi Refrigerator Mini        | Refrigerators       |              1 | LOW STOCK
+       8495 | Xiaomi Soft Drink 2             | Soft Drinks         |              1 | LOW STOCK
+       6937 | Xiaomi Speaker 3                | Speakers            |              1 | LOW STOCK
+       8774 | Xiaomi Sugar and Salt 2         | Sugar and Salt      |              1 | LOW STOCK
+       5025 | Xiaomi Trouser                  | Trousers            |              1 | LOW STOCK
+       6770 | Yamaha Dresse 2                 | Dresses             |              1 | LOW STOCK
+       6772 | Yamaha Dresse Max               | Dresses             |              1 | LOW STOCK
+       5541 | Yamaha Women Bag Max            | Women Bags          |              1 | LOW STOCK
+       7699 | Zeepay Detergent XL             | Detergents          |              1 | LOW STOCK
+       5154 | Zeepay Diaper Max               | Diapers             |              1 | LOW STOCK
+       5421 | Zeepay Disinfectant Mini        | Disinfectants       |              1 | LOW STOCK
+       8008 | Zeepay Feature Phone 3          | Feature Phones      |              1 | LOW STOCK
+       7613 | Zeepay First Aid Mini           | First Aid           |              1 | LOW STOCK
+       7927 | Zeepay Haircare Mini            | Haircare            |              1 | LOW STOCK
+       7584 | Zeepay Moisturiser 3            | Moisturisers        |              1 | LOW STOCK
+       5423 | Zeepay Sunscreen Lite           | Sunscreen           |              1 | LOW STOCK
+       5995 | Acer Air Conditioner            | Air Conditioners    |              2 | LOW STOCK
+       7964 | Acer Cooker Max                 | Cookers             |              2 | LOW STOCK
+       7399 | Acer Moisturiser Mini           | Moisturisers        |              2 | LOW STOCK
+       5388 | Acer Monitor XL                 | Monitors            |              2 | LOW STOCK
+       5802 | Acer Smart TV Plus              | Smart TVs           |              2 | LOW STOCK
+       7780 | Acer Toiletrie Plus             | Toiletries          |              2 | LOW STOCK
+       6012 | Anker Baby Feeding Max          | Baby Feeding        |              2 | LOW STOCK
+       8952 | Anker Desktop 3                 | Desktops            |              2 | LOW STOCK
+       6289 | Anker Diaper Mini               | Diapers             |              2 | LOW STOCK
+       5048 | Anker Educational Toy Lite      | Educational Toys    |              2 | LOW STOCK
+       8019 | Anker Educational Toy Mini      | Educational Toys    |              2 | LOW STOCK
+       6143 | Anker Neo 2                     | Smartphones         |              2 | LOW STOCK
+       5832 | Anker Outdoor Toy Lite          | Outdoor Toys        |              2 | LOW STOCK
+       7384 | Anker Over-Ear Max              | Over-Ear            |              2 | LOW STOCK
+       6110 | Anker Rice Max                  | Rice                |              2 | LOW STOCK
+       8232 | Anker Speaker Max               | Speakers            |              2 | LOW STOCK
+       5533 | Anker TV Accessorie Lite        | TV Accessories      |              2 | LOW STOCK
+       7443 | Asus In-Ear Plus                | In-Ear              |              2 | LOW STOCK
+       8344 | Asus Juice 3                    | Juices              |              2 | LOW STOCK
+       6533 | Asus Keyboard                   | Keyboards           |              2 | LOW STOCK
+       5812 | Asus Mice Max                   | Mice                |              2 | LOW STOCK
+       7678 | Asus Soft Drink 3               |                     |              2 | LOW STOCK
+       5201 | Asus Soft Drink Lite            | Soft Drinks         |              2 | LOW STOCK
+       5030 | Binatone Flour XL               | Flour               |              2 | LOW STOCK
+       8051 | Binatone Mice Plus              | Mice                |              2 | LOW STOCK
+       5737 | Binatone Over-Ear Plus          | Over-Ear            |              2 | LOW STOCK
+       7723 | Binatone Refrigerator 2         | Refrigerators       |              2 | LOW STOCK
+       8111 | Binatone Speaker 3              | Speakers            |              2 | LOW STOCK
+       5729 | Binatone Tea and Coffee 2       | Tea and Coffee      |              2 | LOW STOCK
+       6063 | Binatone Washing Machine Lite   | Washing Machines    |              2 | LOW STOCK
+       7137 | Bruhm Blender XL                | Blenders            |              2 | LOW STOCK
+       8887 | Bruhm Cooker Lite               | Cookers             |              2 | LOW STOCK
+       8108 | Bruhm Desktop Plus              | Desktops            |              2 | LOW STOCK
+       8640 | Bruhm Kids Clothing Plus        | Kids Clothing       |              2 | LOW STOCK
+       7764 | Bruhm Water Mini                | Water               |              2 | LOW STOCK
+       5654 | Bruhm Women Bag Mini            | Women Bags          |              2 | LOW STOCK
+       6985 | Dell Air Conditioner Plus       | Air Conditioners    |              2 | LOW STOCK
+       7570 | Dell Baby Care 2                | Baby Care           |              2 | LOW STOCK
+       6590 | Dell Soft Drink                 | Soft Drinks         |              2 | LOW STOCK
+       8757 | Fanmilk Kids Clothing           | Kids Clothing       |              2 | LOW STOCK
+       7769 | Fanmilk Kids Clothing Max       | Kids Clothing       |              2 | LOW STOCK
+       6621 | Fanmilk Microwave 2             | Microwaves          |              2 | LOW STOCK
+       5187 | Fanmilk Rice XL                 | Rice                |              2 | LOW STOCK
+       5510 | Fanmilk Shirt Lite              | Shirts              |              2 | LOW STOCK
+       5803 | Fanmilk Soft Drink Max          | Soft Drinks         |              2 | LOW STOCK
+       8572 | Fanmilk Supplement 3            | Supplements         |              2 | LOW STOCK
+       6082 | Fanmilk Washing Machine 3       | Washing Machines    |              2 | LOW STOCK
+       7112 | Fanmilk Women Footwear Max      | Women Footwear      |              2 | LOW STOCK
+       5402 | Frytol Detergent Mini           | Detergents          |              2 | LOW STOCK
+       8451 | Frytol Disinfectant XL          | Disinfectants       |              2 | LOW STOCK
+       8647 | Frytol Kettle Plus              | Kettles             |              2 | LOW STOCK
+       6050 | Frytol Speaker 2                | Speakers            |              2 | LOW STOCK
+       6443 | Frytol Women Bag Plus           | Women Bags          |              2 | LOW STOCK
+       8619 | Frytol Women Footwear 2         | Women Footwear      |              2 | LOW STOCK
+       7230 | Gino Air Conditioner Plus       | Air Conditioners    |              2 | LOW STOCK
+       7198 | Gino Baby Feeding Lite          | Baby Feeding        |              2 | LOW STOCK
+       8213 | Gino Disinfectant Mini          | Disinfectants       |              2 | LOW STOCK
+       5282 | Gino Fan                        | Fans                |              2 | LOW STOCK
+       6529 | Gino First Aid Plus             | First Aid           |              2 | LOW STOCK
+       5584 | Gino Keyboard Plus              | Keyboards           |              2 | LOW STOCK
+       7608 | Gino Men Accessorie             | Men Accessories     |              2 | LOW STOCK
+       6827 | Gino Oil Lite                   | Oil                 |              2 | LOW STOCK
+       6569 | Gino Smart TV                   | Smart TVs           |              2 | LOW STOCK
+       6637 | Gino Toiletrie                  | Toiletries          |              2 | LOW STOCK
+       6861 | Gino Water Mini                 | Water               |              2 | LOW STOCK
+       7854 | Gino Women Accessorie Mini      | Women Accessories   |              2 | LOW STOCK
+       7626 | Gino Women Footwear Plus        | Women Footwear      |              2 | LOW STOCK
+       6141 | Hisense Flour Plus              | Flour               |              2 | LOW STOCK
+       8866 | Hisense Iron Plus               | Irons               |              2 | LOW STOCK
+       6515 | Hisense Mice 2                  | Mice                |              2 | LOW STOCK
+       6488 | Hisense Monitor Plus            | Monitors            |              2 | LOW STOCK
+       6846 | Hisense Over-Ear Mini           | Over-Ear            |              2 | LOW STOCK
+       5312 | Hisense Smart TV 2              | Smart TVs           |              2 | LOW STOCK
+       7928 | Hisense Smart TV Max            | Smart TVs           |              2 | LOW STOCK
+       8330 | HP Kids Footwear Lite           | Kids Footwear       |              2 | LOW STOCK
+       7357 | HP Kids Footwear Max            | Kids Footwear       |              2 | LOW STOCK
+       5379 | HP Outdoor Toy 3                | Outdoor Toys        |              2 | LOW STOCK
+       7365 | HP Power Bank Mini              | Power Banks         |              2 | LOW STOCK
+       6789 | HP Rice 2                       | Rice                |              2 | LOW STOCK
+       5604 | HP Washing Machine Lite         | Washing Machines    |              2 | LOW STOCK
+       5653 | HP Washing Machine Lite         | Washing Machines    |              2 | LOW STOCK
+       5009 | Ideal Blender Plus              | Blenders            |              2 | LOW STOCK
+       5859 | Ideal Desktop                   | Desktops            |              2 | LOW STOCK
+       8388 | Ideal Diaper Plus               | Diapers             |              2 | LOW STOCK
+       7876 | Ideal Feature Phone Max         | Feature Phones      |              2 | LOW STOCK
+       7410 | Ideal Feature Phone Max         | Feature Phones      |              2 | LOW STOCK
+       6976 | Ideal Men Footwear              | Men Footwear        |              2 | LOW STOCK
+       5219 | Ideal Oral Care                 | Oral Care           |              2 | LOW STOCK
+       7377 | Ideal Speaker 3                 | Speakers            |              2 | LOW STOCK
+       7845 | Ideal True Wirele Lite          | True Wireless       |              2 | LOW STOCK
+       8271 | Ideal Women Footwear 3          | Women Footwear      |              2 | LOW STOCK
+       6931 | Infinix Aspire                  | Laptops             |              2 | LOW STOCK
+       5032 | Infinix Baby Care Plus          | Baby Care           |              2 | LOW STOCK
+       7423 | Infinix Baby Care XL            | Baby Care           |              2 | LOW STOCK
+       5717 | Infinix Clear Case XL           | Cases               |              2 | LOW STOCK
+       5227 | Infinix Haircare Mini           | Haircare            |              2 | LOW STOCK
+       8179 | Infinix Men Accessorie          | Men Accessories     |              2 | LOW STOCK
+       6536 | Infinix Mice                    | Mice                |              2 | LOW STOCK
+       5007 | Infinix Mice Plus               | Mice                |              2 | LOW STOCK
+       5671 | Infinix Outdoor Toy Max         | Outdoor Toys        |              2 | LOW STOCK
+       6910 | Infinix Speaker 2               | Speakers            |              2 | LOW STOCK
+       5073 | Infinix Tea and Coffee XL       | Tea and Coffee      |              2 | LOW STOCK
+       8005 | Infinix Trouser Plus            | Trousers            |              2 | LOW STOCK
+       5484 | Itel Detergent Lite             | Detergents          |              2 | LOW STOCK
+       7461 | Itel Disinfectant 2             | Disinfectants       |              2 | LOW STOCK
+       6684 | Itel Microwave XL               | Microwaves          |              2 | LOW STOCK
+       5055 | Itel Women Bag                  | Women Bags          |              2 | LOW STOCK
+       5993 | Itel Women Bag Mini             | Women Bags          |              2 | LOW STOCK
+       5155 | JBL Aspire                      | Laptops             |              2 | LOW STOCK
+       8966 | JBL Flour 3                     | Flour               |              2 | LOW STOCK
+       8512 | JBL Soft Drink Plus             | Soft Drinks         |              2 | LOW STOCK
+       7719 | JBL Sunscreen XL                | Sunscreen           |              2 | LOW STOCK
+       6661 | JBL Trouser 2                   | Trousers            |              2 | LOW STOCK
+       5853 | Kasapreko Baby Feeding 3        | Baby Feeding        |              2 | LOW STOCK
+       5259 | Kasapreko Detergent Mini        | Detergents          |              2 | LOW STOCK
+       5615 | Kasapreko Flour Plus            | Flour               |              2 | LOW STOCK
+       6088 | Kasapreko Kettle Plus           | Kettles             |              2 | LOW STOCK
+       8918 | Kasapreko Shirt XL              | Shirts              |              2 | LOW STOCK
+       6554 | Kasapreko Toiletrie XL          | Toiletries          |              2 | LOW STOCK
+       5529 | Kasapreko Washing Machine Lite  | Washing Machines    |              2 | LOW STOCK
+       5413 | Kiwi Over-Ear 2                 | Over-Ear            |              2 | LOW STOCK
+       5878 | Lenovo Baby Care Max            | Baby Care           |              2 | LOW STOCK
+       5670 | Lenovo Desktop Lite             | Desktops            |              2 | LOW STOCK
+       8511 | Lenovo Desktop Lite             | Desktops            |              2 | LOW STOCK
+       6816 | Lenovo In-Ear 3                 | In-Ear              |              2 | LOW STOCK
+       8671 | Lenovo Power Bank XL            | Power Banks         |              2 | LOW STOCK
+       7428 | Lenovo Refrigerator Mini        | Refrigerators       |              2 | LOW STOCK
+       8981 | Lenovo Silicone Case Max        | Cases               |              2 | LOW STOCK
+       7508 | Lenovo Soft Drink 3             | Soft Drinks         |              2 | LOW STOCK
+       7242 | Lenovo Sunscreen 2              | Sunscreen           |              2 | LOW STOCK
+       8464 | Lenovo Supplement Lite          | Supplements         |              2 | LOW STOCK
+       7957 | Lenovo Tea and Coffee Plus      | Tea and Coffee      |              2 | LOW STOCK
+       8501 | Lenovo TV Accessorie XL         | TV Accessories      |              2 | LOW STOCK
+       6425 | Lenovo Washing Machine Plus     | Washing Machines    |              2 | LOW STOCK
+       8906 | Lenovo Water 2                  | Water               |              2 | LOW STOCK
+       8319 | LG Cooker 2                     | Cookers             |              2 | LOW STOCK
+       5663 | LG Detergent 3                  | Detergents          |              2 | LOW STOCK
+       8704 | LG Disinfectant                 | Disinfectants       |              2 | LOW STOCK
+       6297 | LG Juice                        | Juices              |              2 | LOW STOCK
+       6429 | LG Keyboard Lite                | Keyboards           |              2 | LOW STOCK
+       7219 | LG Sunscreen XL                 | Sunscreen           |              2 | LOW STOCK
+       8594 | Melcom Baby Feeding XL          | Baby Feeding        |              2 | LOW STOCK
+       5577 | Melcom Keyboard Mini            | Keyboards           |              2 | LOW STOCK
+       7503 | Melcom Speaker 3                | Speakers            |              2 | LOW STOCK
+       8004 | Melcom TV Accessorie Plus       | TV Accessories      |              2 | LOW STOCK
+       8710 | Midea Flour XL                  | Flour               |              2 | LOW STOCK
+       6617 | Midea Haircare 3                | Haircare            |              2 | LOW STOCK
+       7255 | Midea Hot Lite                  | Smartphones         |              2 | LOW STOCK
+       7821 | Midea Keyboard 2                | Keyboards           |              2 | LOW STOCK
+       8455 | Midea Monitor Max               | Monitors            |              2 | LOW STOCK
+       5692 | Midea True Wirele 3             | True Wireless       |              2 | LOW STOCK
+       5472 | Midea TV Accessorie Max         | TV Accessories      |              2 | LOW STOCK
+       5416 | Nasco Car Charger Max           | Chargers            |              2 | LOW STOCK
+       8865 | Nasco Feature Phone 2           | Feature Phones      |              2 | LOW STOCK
+       6085 | Nasco Flour 3                   | Flour               |              2 | LOW STOCK
+       7653 | Nasco Haircare Lite             | Haircare            |              2 | LOW STOCK
+       6943 | Nasco Juice                     | Juices              |              2 | LOW STOCK
+       7229 | Nasco Men Accessorie 2          | Men Accessories     |              2 | LOW STOCK
+       5632 | Nasco Outdoor Toy XL            | Outdoor Toys        |              2 | LOW STOCK
+       5439 | Nasco Soft Drink Mini           | Soft Drinks         |              2 | LOW STOCK
+       8962 | Nasco Speaker                   | Speakers            |              2 | LOW STOCK
+       7105 | Nasco Trouser Plus              | Trousers            |              2 | LOW STOCK
+       7413 | Nasco TV Accessorie 2           | TV Accessories      |              2 | LOW STOCK
+       8603 | Nasco Women Accessorie Max      | Women Accessories   |              2 | LOW STOCK
+       8175 | Nestle Keyboard 3               | Keyboards           |              2 | LOW STOCK
+       6062 | Nestle Outdoor Toy              | Outdoor Toys        |              2 | LOW STOCK
+       5759 | Nestle Power Bank Plus          | Power Banks         |              2 | LOW STOCK
+       8454 | Nestle Smart TV Max             | Smart TVs           |              2 | LOW STOCK
+       7605 | Nokia Feature Phone Plus        | Feature Phones      |              2 | LOW STOCK
+       7709 | Nokia Power Bank Max            | Power Banks         |              2 | LOW STOCK
+       8261 | Nokia Pro 2                     | Smartphones         |              2 | LOW STOCK
+       8096 | Nokia Refrigerator 3            | Refrigerators       |              2 | LOW STOCK
+       7833 | Nokia Rice Max                  | Rice                |              2 | LOW STOCK
+       6487 | Nokia TV Accessorie 2           | TV Accessories      |              2 | LOW STOCK
+       5502 | Oraimo Desktop Plus             |                     |              2 | LOW STOCK
+       7026 | Oraimo Detergent 2              | Detergents          |              2 | LOW STOCK
+       5045 | Oraimo Diaper                   | Diapers             |              2 | LOW STOCK
+       6526 | Oraimo Fast Charger Mini        | Chargers            |              2 | LOW STOCK
+       5420 | Oraimo Haircare                 | Haircare            |              2 | LOW STOCK
+       7284 | Oraimo Iron Mini                | Irons               |              2 | LOW STOCK
+       5122 | Oraimo Mice XL                  | Mice                |              2 | LOW STOCK
+       7829 | Oraimo Paper Good Max           | Paper Goods         |              2 | LOW STOCK
+       8799 | Oraimo Supplement 2             | Supplements         |              2 | LOW STOCK
+       8492 | Pumpy First Aid Mini            | First Aid           |              2 | LOW STOCK
+       6250 | Pumpy Oil 2                     | Oil                 |              2 | LOW STOCK
+       8387 | Pumpy Toiletrie 2               | Toiletries          |              2 | LOW STOCK
+       8469 | Redmi Educational Toy           | Educational Toys    |              2 | LOW STOCK
+       5722 | Redmi Educational Toy Plus      | Educational Toys    |              2 | LOW STOCK
+       8444 | Redmi Feature Phone 3           | Feature Phones      |              2 | LOW STOCK
+       8077 | Redmi Juice 2                   | Juices              |              2 | LOW STOCK
+       7744 | Redmi Keyboard Max              | Keyboards           |              2 | LOW STOCK
+       6710 | Redmi Paper Good                | Paper Goods         |              2 | LOW STOCK
+       7650 | Redmi Speaker 2                 | Speakers            |              2 | LOW STOCK
+       5039 | Samsung Flour Lite              | Flour               |              2 | LOW STOCK
+       8804 | Samsung Moisturiser Max         | Moisturisers        |              2 | LOW STOCK
+       6072 | Samsung Moisturiser Plus        | Moisturisers        |              2 | LOW STOCK
+       5208 | Samsung Refrigerator 3          | Refrigerators       |              2 | LOW STOCK
+       8057 | Sunlight Diaper 3               | Diapers             |              2 | LOW STOCK
+       8360 | Sunlight Kids Footwear          | Kids Footwear       |              2 | LOW STOCK
+       8263 | Sunlight Men Footwear Max       | Men Footwear        |              2 | LOW STOCK
+       9013 | Sunlight Paper Good 2           | Paper Goods         |              2 | LOW STOCK
+       6042 | Sunlight Paper Good Lite        | Paper Goods         |              2 | LOW STOCK
+       8163 | Sunlight Power Bank Lite        | Power Banks         |              2 | LOW STOCK
+       9006 | Sunlight Soundbar Mini          | Soundbars           |              2 | LOW STOCK
+       7162 | Sunlight Trouser Plus           | Trousers            |              2 | LOW STOCK
+       7234 | Tecno Educational Toy 3         | Educational Toys    |              2 | LOW STOCK
+       7158 | Tecno Men Accessorie Max        | Men Accessories     |              2 | LOW STOCK
+       7972 | Tecno Monitor                   | Monitors            |              2 | LOW STOCK
+       5619 | Tecno Over-Ear 2                | Over-Ear            |              2 | LOW STOCK
+       9023 | Tecno Rice Lite                 | Rice                |              2 | LOW STOCK
+       8272 | Unilever Blender Lite           | Blenders            |              2 | LOW STOCK
+       7777 | Unilever Desktop 2              | Desktops            |              2 | LOW STOCK
+       5306 | Unilever Diaper Plus            | Diapers             |              2 | LOW STOCK
+       7210 | Unilever First Aid Mini         | First Aid           |              2 | LOW STOCK
+       7892 | Unilever Flip Cover Lite        | Cases               |              2 | LOW STOCK
+       5868 | Unilever Haircare Lite          | Haircare            |              2 | LOW STOCK
+       8279 | Unilever IdeaPad XL             | Laptops             |              2 | LOW STOCK
+       8542 | Unilever Keyboard Max           | Keyboards           |              2 | LOW STOCK
+       6701 | Unilever Microwave Max          | Microwaves          |              2 | LOW STOCK
+       8525 | Unilever Over-Ear Mini          | Over-Ear            |              2 | LOW STOCK
+       5138 | Unilever Supplement XL          | Supplements         |              2 | LOW STOCK
+       6075 | Unilever Women Bag 2            | Women Bags          |              2 | LOW STOCK
+       7532 | Voltic Aspire XL                | Laptops             |              2 | LOW STOCK
+       6104 | Voltic Desktop Lite             | Desktops            |              2 | LOW STOCK
+       6463 | Voltic In-Ear 3                 | In-Ear              |              2 | LOW STOCK
+       6957 | Voltic In-Ear Mini              | In-Ear              |              2 | LOW STOCK
+       7243 | Voltic Kids Clothing 2          | Kids Clothing       |              2 | LOW STOCK
+       7720 | Voltic Kids Clothing Mini       | Kids Clothing       |              2 | LOW STOCK
+       7931 | Voltic Men Accessorie Lite      | Men Accessories     |              2 | LOW STOCK
+       8197 | Voltic Monitor                  | Monitors            |              2 | LOW STOCK
+       7788 | Voltic Sunscreen                | Sunscreen           |              2 | LOW STOCK
+       6520 | Xiaomi Car Charger 3            | Chargers            |              2 | LOW STOCK
+       5600 | Xiaomi Laptop Bag 3             | Laptop Bags         |              2 | LOW STOCK
+       5367 | Xiaomi Men Footwear 3           | Men Footwear        |              2 | LOW STOCK
+       6351 | Xiaomi Mice Max                 | Mice                |              2 | LOW STOCK
+       7809 | Xiaomi Monitor                  | Monitors            |              2 | LOW STOCK
+       8960 | Xiaomi Outdoor Toy 3            | Outdoor Toys        |              2 | LOW STOCK
+       6963 | Xiaomi Soft Drink Max           | Soft Drinks         |              2 | LOW STOCK
+       8996 | Xiaomi Soft Drink Mini          | Soft Drinks         |              2 | LOW STOCK
+       6200 | Xiaomi Trouser 2                | Trousers            |              2 | LOW STOCK
+       6417 | Xiaomi Women Accessorie Max     | Women Accessories   |              2 | LOW STOCK
+       8195 | Yamaha In-Ear 3                 | In-Ear              |              2 | LOW STOCK
+       8848 | Yamaha Microwave XL             | Microwaves          |              2 | LOW STOCK
+       5755 | Yamaha Moisturiser Plus         | Moisturisers        |              2 | LOW STOCK
+       8198 | Yamaha Oil Plus                 | Oil                 |              2 | LOW STOCK
+       5475 | Yamaha Paper Good 2             | Paper Goods         |              2 | LOW STOCK
+       8322 | Yamaha Pro Plus                 | Smartphones         |              2 | LOW STOCK
+       5056 | Yamaha Soundbar 3               | Soundbars           |              2 | LOW STOCK
+       7065 | Yamaha True Wirele              | True Wireless       |              2 | LOW STOCK
+       6374 | Yamaha Women Bag 3              | Women Bags          |              2 | LOW STOCK
+       7524 | Zeepay Cooker 3                 | Cookers             |              2 | LOW STOCK
+       7434 | Zeepay Flour                    | Flour               |              2 | LOW STOCK
+       7039 | Zeepay Juice 2                  | Juices              |              2 | LOW STOCK
+       7656 | Zeepay Pro 2                    | Smartphones         |              2 | LOW STOCK
+       5485 | Zeepay Rice Lite                | Rice                |              2 | LOW STOCK
+       9017 | Zeepay Rice XL                  | Rice                |              2 | LOW STOCK
+       6405 | Zeepay Screen Protector Max     | Screen Protectors   |              2 | LOW STOCK
+       8361 | Zeepay Trouser Max              | Trousers            |              2 | LOW STOCK
+       8453 | Acer Baby Feeding XL            | Baby Feeding        |              3 | LOW STOCK
+       5297 | Acer Desktop Lite               | Desktops            |              3 | LOW STOCK
+       6207 | Acer Dresse 3                   | Dresses             |              3 | LOW STOCK
+       7581 | Acer Iron 2                     | Irons               |              3 | LOW STOCK
+       7838 | Acer Laptop Bag Mini            | Laptop Bags         |              3 | LOW STOCK
+       6811 | Acer Power Bank Mini            | Power Banks         |              3 | LOW STOCK
+       5022 | Acer Refrigerator Plus          | Refrigerators       |              3 | LOW STOCK
+       6240 | Anker Desktop Plus              | Desktops            |              3 | LOW STOCK
+       7185 | Anker Fast Charger Mini         | Chargers            |              3 | LOW STOCK
+       7695 | Anker Kids Clothing 2           | Kids Clothing       |              3 | LOW STOCK
+       7446 | Anker Men Footwear              | Men Footwear        |              3 | LOW STOCK
+       7329 | Anker Neo 2                     | Smartphones         |              3 | LOW STOCK
+       8292 | Anker Speaker Lite              | Speakers            |              3 | LOW STOCK
+       6731 | Anker Sugar and Salt Max        | Sugar and Salt      |              3 | LOW STOCK
+       7435 | Anker Women Bag                 | Women Bags          |              3 | LOW STOCK
+       5135 | Asus Blender                    | Blenders            |              3 | LOW STOCK
+       5479 | Asus Detergent Plus             | Detergents          |              3 | LOW STOCK
+       6119 | Asus Kids Footwear 3            | Kids Footwear       |              3 | LOW STOCK
+       8808 | Asus Men Footwear Mini          | Men Footwear        |              3 | LOW STOCK
+       6885 | Asus Rice Plus                  | Rice                |              3 | LOW STOCK
+       7181 | Asus Screen Protector Lite      | Screen Protectors   |              3 | LOW STOCK
+       7586 | Asus TV Accessorie              | TV Accessories      |              3 | LOW STOCK
+       7561 | Asus Wall Adapter Max           | Chargers            |              3 | LOW STOCK
+       6190 | Asus Women Bag Mini             | Women Bags          |              3 | LOW STOCK
+       5395 | Binatone Detergent Lite         | Detergents          |              3 | LOW STOCK
+       7724 | Binatone Haircare 2             | Haircare            |              3 | LOW STOCK
+       5504 | Binatone In-Ear Lite            | In-Ear              |              3 | LOW STOCK
+       8533 | Binatone Iron 3                 | Irons               |              3 | LOW STOCK
+       8563 | Binatone Kettle Mini            | Kettles             |              3 | LOW STOCK
+       5470 | Binatone Monitor Lite           | Monitors            |              3 | LOW STOCK
+       5834 | Binatone Paper Good 2           | Paper Goods         |              3 | LOW STOCK
+       6587 | Binatone Smart TV Mini          | Smart TVs           |              3 | LOW STOCK
+       6071 | Binatone Spark Mini             | Smartphones         |              3 | LOW STOCK
+       6875 | Binatone TV Accessorie Mini     | TV Accessories      |              3 | LOW STOCK
+       7697 | Bruhm First Aid 3               | First Aid           |              3 | LOW STOCK
+       7740 | Bruhm Over-Ear Plus             | Over-Ear            |              3 | LOW STOCK
+       6464 | Bruhm Screen Protector Plus     | Screen Protectors   |              3 | LOW STOCK
+       8703 | Bruhm Supplement Plus           | Supplements         |              3 | LOW STOCK
+       6136 | Bruhm Washing Machine Max       | Washing Machines    |              3 | LOW STOCK
+       5331 | Dell Flour                      | Flour               |              3 | LOW STOCK
+       5556 | Dell Pro Plus                   | Smartphones         |              3 | LOW STOCK
+       5156 | Dell Screen Protector Mini      | Screen Protectors   |              3 | LOW STOCK
+       8956 | Dell True Wirele 2              | True Wireless       |              3 | LOW STOCK
+       7421 | Dell Women Bag 3                | Women Bags          |              3 | LOW STOCK
+       5721 | Fanmilk Mice                    | Mice                |              3 | LOW STOCK
+       8120 | Fanmilk Microwave Plus          | Microwaves          |              3 | LOW STOCK
+       5351 | Fanmilk Toiletrie               | Toiletries          |              3 | LOW STOCK
+       5139 | Fanmilk Women Accessorie Max    | Women Accessories   |              3 | LOW STOCK
+       7507 | Frytol Baby Care Max            | Baby Care           |              3 | LOW STOCK
+       5321 | Frytol Flour Mini               | Flour               |              3 | LOW STOCK
+       6553 | Frytol Kids Footwear Max        | Kids Footwear       |              3 | LOW STOCK
+       8747 | Frytol Laptop Bag 2             | Laptop Bags         |              3 | LOW STOCK
+       8088 | Frytol Mice XL                  | Mice                |              3 | LOW STOCK
+       8540 | Frytol Outdoor Toy 2            | Outdoor Toys        |              3 | LOW STOCK
+       7979 | Frytol Over-Ear XL              | Over-Ear            |              3 | LOW STOCK
+       8235 | Frytol Silicone Case Plus       | Cases               |              3 | LOW STOCK
+       8010 | Frytol Sunscreen 2              | Sunscreen           |              3 | LOW STOCK
+       6905 | Frytol TV Accessorie Mini       | TV Accessories      |              3 | LOW STOCK
+       7631 | Gino Clear Case XL              | Cases               |              3 | LOW STOCK
+       5657 | Gino Kettle Mini                | Kettles             |              3 | LOW STOCK
+       7160 | Gino Keyboard Plus              | Keyboards           |              3 | LOW STOCK
+       6461 | Gino Oil XL                     | Oil                 |              3 | LOW STOCK
+       7598 | Gino Over-Ear Max               | Over-Ear            |              3 | LOW STOCK
+       8867 | Gino Rice Mini                  | Rice                |              3 | LOW STOCK
+       7292 | Gino Soft Drink Lite            | Soft Drinks         |              3 | LOW STOCK
+       6826 | Gino Supplement                 | Supplements         |              3 | LOW STOCK
+       6732 | Gino Women Accessorie XL        | Women Accessories   |              3 | LOW STOCK
+       8346 | Hisense Blender Mini            | Blenders            |              3 | LOW STOCK
+       8753 | Hisense Cooker                  | Cookers             |              3 | LOW STOCK
+       5049 | Hisense Desktop Lite            | Desktops            |              3 | LOW STOCK
+       5277 | Hisense Detergent 2             | Detergents          |              3 | LOW STOCK
+       5815 | Hisense Kids Footwear Mini      | Kids Footwear       |              3 | LOW STOCK
+       5977 | Hisense Over-Ear 2              | Over-Ear            |              3 | LOW STOCK
+       8362 | Hisense Power Bank 3            | Power Banks         |              3 | LOW STOCK
+       7905 | Hisense Sugar and Salt Lite     | Sugar and Salt      |              3 | LOW STOCK
+       6485 | Hisense Sunscreen               | Sunscreen           |              3 | LOW STOCK
+       8258 | Hisense Women Footwear 3        | Women Footwear      |              3 | LOW STOCK
+       7439 | HP Baby Feeding XL              | Baby Feeding        |              3 | LOW STOCK
+       8502 | HP Dresse Max                   | Dresses             |              3 | LOW STOCK
+       8888 | HP Educational Toy              | Educational Toys    |              3 | LOW STOCK
+       7711 | HP Fan 3                        | Fans                |              3 | LOW STOCK
+       6619 | HP Fan Max                      | Fans                |              3 | LOW STOCK
+       7239 | HP Fast Charger Plus            | Chargers            |              3 | LOW STOCK
+       8587 | HP Feature Phone                | Feature Phones      |              3 | LOW STOCK
+       6999 | HP First Aid 3                  | First Aid           |              3 | LOW STOCK
+       6288 | HP In-Ear Mini                  | In-Ear              |              3 | LOW STOCK
+       7216 | HP Kids Clothing 3              | Kids Clothing       |              3 | LOW STOCK
+       6273 | HP Power Bank XL                | Power Banks         |              3 | LOW STOCK
+       5933 | HP Sunscreen Max                | Sunscreen           |              3 | LOW STOCK
+       8790 | HP True Wirele Lite             | True Wireless       |              3 | LOW STOCK
+       8218 | HP Water 2                      | Water               |              3 | LOW STOCK
+       6198 | HP Women Bag Mini               | Women Bags          |              3 | LOW STOCK
+       8393 | Ideal Cooker Mini               | Cookers             |              3 | LOW STOCK
+       8773 | Ideal Feature Phone Plus        | Feature Phones      |              3 | LOW STOCK
+       5339 | Ideal Kettle Plus               | Kettles             |              3 | LOW STOCK
+       7064 | Ideal Keyboard                  | Keyboards           |              3 | LOW STOCK
+       7733 | Ideal Speaker 3                 | Speakers            |              3 | LOW STOCK
+       8356 | Ideal Sunscreen Mini            | Sunscreen           |              3 | LOW STOCK
+       6407 | Ideal Women Footwear Lite       | Women Footwear      |              3 | LOW STOCK
+       8462 | Infinix Aspire XL               | Laptops             |              3 | LOW STOCK
+       5024 | Infinix Baby Care Max           | Baby Care           |              3 | LOW STOCK
+       6563 | Infinix Car Charger 3           | Chargers            |              3 | LOW STOCK
+       5065 | Infinix Dresse Mini             | Dresses             |              3 | LOW STOCK
+       8304 | Infinix Educational Toy 2       | Educational Toys    |              3 | LOW STOCK
+       6044 | Infinix Kids Footwear XL        | Kids Footwear       |              3 | LOW STOCK
+       7725 | Infinix Men Footwear Plus       | Men Footwear        |              3 | LOW STOCK
+       5689 | Infinix Men Footwear XL         | Men Footwear        |              3 | LOW STOCK
+       8003 | Infinix Microwave Mini          | Microwaves          |              3 | LOW STOCK
+       5701 | Infinix Oral Care Mini          | Oral Care           |              3 | LOW STOCK
+       8630 | Infinix Power Bank              | Power Banks         |              3 | LOW STOCK
+       6096 | Infinix Soft Drink Lite         | Soft Drinks         |              3 | LOW STOCK
+       7610 | Infinix Soft Drink XL           | Soft Drinks         |              3 | LOW STOCK
+       7537 | Infinix Sugar and Salt Mini     | Sugar and Salt      |              3 | LOW STOCK
+       6570 | Infinix Tea and Coffee 2        | Tea and Coffee      |              3 | LOW STOCK
+       8792 | Infinix Trouser XL              | Trousers            |              3 | LOW STOCK
+       7495 | Infinix True Wirele XL          | True Wireless       |              3 | LOW STOCK
+       6419 | Itel Baby Feeding 2             | Baby Feeding        |              3 | LOW STOCK
+       7751 | Itel Desktop Plus               | Desktops            |              3 | LOW STOCK
+       8706 | Itel Diaper                     | Diapers             |              3 | LOW STOCK
+       7155 | Itel Disinfectant Mini          | Disinfectants       |              3 | LOW STOCK
+       6453 | Itel Dresse Lite                | Dresses             |              3 | LOW STOCK
+       8458 | Itel Men Footwear               | Men Footwear        |              3 | LOW STOCK
+       6155 | Itel Mice Plus                  | Mice                |              3 | LOW STOCK
+       6785 | Itel Outdoor Toy Max            | Outdoor Toys        |              3 | LOW STOCK
+       6573 | Itel True Wirele Max            | True Wireless       |              3 | LOW STOCK
+       5685 | Itel Women Bag Plus             | Women Bags          |              3 | LOW STOCK
+       6681 | JBL Dresse 3                    | Dresses             |              3 | LOW STOCK
+       7500 | JBL Dresse Max                  | Dresses             |              3 | LOW STOCK
+       6135 | JBL Men Footwear Lite           | Men Footwear        |              3 | LOW STOCK
+       6903 | JBL Moisturiser Plus            | Moisturisers        |              3 | LOW STOCK
+       5211 | JBL Oral Care 2                 | Oral Care           |              3 | LOW STOCK
+       8874 | JBL Women Accessorie            | Women Accessories   |              3 | LOW STOCK
+       6286 | Kasapreko Disinfectant Plus     | Disinfectants       |              3 | LOW STOCK
+       6479 | Kasapreko First Aid 2           | First Aid           |              3 | LOW STOCK
+       7459 | Kasapreko Over-Ear Mini         | Over-Ear            |              3 | LOW STOCK
+       7737 | Kasapreko Power Bank Max        | Power Banks         |              3 | LOW STOCK
+       6980 | Kasapreko Screen Protector Plus | Screen Protectors   |              3 | LOW STOCK
+       7146 | Kasapreko Wall Adapter Plus     | Chargers            |              3 | LOW STOCK
+       7188 | Kasapreko Water                 | Water               |              3 | LOW STOCK
+       8579 | Kasapreko Women Bag             | Women Bags          |              3 | LOW STOCK
+       7236 | Kiwi Diaper Lite                | Diapers             |              3 | LOW STOCK
+       5522 | Kiwi Disinfectant Mini          | Seasonal Promotions |              3 | LOW STOCK
+       8143 | Kiwi Feature Phone XL           | Feature Phones      |              3 | LOW STOCK
+       7756 | Kiwi Kids Footwear 2            | Kids Footwear       |              3 | LOW STOCK
+       6568 | Kiwi Laptop Bag                 | Laptop Bags         |              3 | LOW STOCK
+       7948 | Kiwi Over-Ear Max               | Over-Ear            |              3 | LOW STOCK
+       5471 | Kiwi Paper Good 2               | Paper Goods         |              3 | LOW STOCK
+       8676 | Kiwi Sunscreen                  | Sunscreen           |              3 | LOW STOCK
+       6686 | Kiwi Supplement                 | Supplements         |              3 | LOW STOCK
+       8985 | Kiwi Women Footwear Lite        | Women Footwear      |              3 | LOW STOCK
+       8204 | Lenovo Cooker                   | Cookers             |              3 | LOW STOCK
+       5869 | Lenovo Detergent 3              | Detergents          |              3 | LOW STOCK
+       5770 | Lenovo Feature Phone 3          | Feature Phones      |              3 | LOW STOCK
+       8736 | Lenovo Haircare Mini            | Haircare            |              3 | LOW STOCK
+       8497 | Lenovo Juice                    | Juices              |              3 | LOW STOCK
+       8315 | Lenovo Kids Footwear Lite       | Kids Footwear       |              3 | LOW STOCK
+       5614 | Lenovo Outdoor Toy Plus         | Outdoor Toys        |              3 | LOW STOCK
+       5411 | Lenovo ProBook                  | Laptops             |              3 | LOW STOCK
+       6189 | Lenovo Shirt XL                 | Shirts              |              3 | LOW STOCK
+       7867 | Lenovo Women Footwear Lite      | Women Footwear      |              3 | LOW STOCK
+       7525 | LG Haircare Lite                | Haircare            |              3 | LOW STOCK
+       6614 | LG Men Footwear Lite            | Men Footwear        |              3 | LOW STOCK
+       5104 | LG Mice 2                       | Mice                |              3 | LOW STOCK
+       5857 | LG Monitor 3                    | Monitors            |              3 | LOW STOCK
+       8340 | LG Oral Care Mini               | Oral Care           |              3 | LOW STOCK
+       5844 | LG Shirt 2                      | Shirts              |              3 | LOW STOCK
+       8118 | Melcom Detergent Lite           | Detergents          |              3 | LOW STOCK
+       7345 | Melcom Men Footwear Lite        | Men Footwear        |              3 | LOW STOCK
+       8040 | Melcom Smart TV Mini            | Smart TVs           |              3 | LOW STOCK
+       7550 | Melcom Supplement 3             | Supplements         |              3 | LOW STOCK
+       8746 | Melcom Trouser Mini             | Trousers            |              3 | LOW STOCK
+       6920 | Melcom Washing Machine Max      | Washing Machines    |              3 | LOW STOCK
+       8664 | Midea Baby Care 3               | Baby Care           |              3 | LOW STOCK
+       5839 | Midea Desktop Mini              | Desktops            |              3 | LOW STOCK
+       7172 | Midea Diaper                    | Diapers             |              3 | LOW STOCK
+       6439 | Midea Disinfectant Plus         | Disinfectants       |              3 | LOW STOCK
+       8979 | Midea Educational Toy Mini      | Educational Toys    |              3 | LOW STOCK
+       8545 | Midea Kettle Plus               | Kettles             |              3 | LOW STOCK
+       8432 | Midea Oil Mini                  | Oil                 |              3 | LOW STOCK
+       5944 | Midea Toiletrie Max             | Toiletries          |              3 | LOW STOCK
+       8504 | Nasco Blender 3                 | Blenders            |              3 | LOW STOCK
+       6986 | Nasco Dresse                    | Dresses             |              3 | LOW STOCK
+       6379 | Nasco Fan XL                    | Fans                |              3 | LOW STOCK
+       5954 | Nasco Iron 3                    | Irons               |              3 | LOW STOCK
+       5021 | Nasco Iron Max                  | Irons               |              3 | LOW STOCK
+       7685 | Nasco Juice Mini                | Juices              |              3 | LOW STOCK
+       7315 | Nasco Men Accessorie Plus       | Men Accessories     |              3 | LOW STOCK
+       7420 | Nasco Outdoor Toy Max           | Outdoor Toys        |              3 | LOW STOCK
+       7296 | Nasco Power Bank Plus           | Power Banks         |              3 | LOW STOCK
+       8277 | Nasco Refrigerator Mini         | Refrigerators       |              3 | LOW STOCK
+       5447 | Nasco Trouser                   | Trousers            |              3 | LOW STOCK
+       6606 | Nasco TV Accessorie Plus        | TV Accessories      |              3 | LOW STOCK
+       5617 | Nasco Washing Machine           |                     |              3 | LOW STOCK
+       5990 | Nestle Disinfectant Mini        | Disinfectants       |              3 | LOW STOCK
+       7391 | Nestle First Aid 2              | First Aid           |              3 | LOW STOCK
+       5273 | Nestle Laptop Bag               | Laptop Bags         |              3 | LOW STOCK
+       6735 | Nestle Laptop Bag Plus          | Laptop Bags         |              3 | LOW STOCK
+       7530 | Nestle Washing Machine Max      | Washing Machines    |              3 | LOW STOCK
+       6219 | Nokia Cooker                    | Cookers             |              3 | LOW STOCK
+       8933 | Nokia Flip Cover                | Cases               |              3 | LOW STOCK
+       5070 | Nokia Monitor 3                 | Monitors            |              3 | LOW STOCK
+       6592 | Nokia Monitor Max               | Monitors            |              3 | LOW STOCK
+       7048 | Nokia Over-Ear 2                | Over-Ear            |              3 | LOW STOCK
+       7074 | Nokia Soft Drink Max            | Soft Drinks         |              3 | LOW STOCK
+       6380 | Nokia Soundbar                  | Soundbars           |              3 | LOW STOCK
+       8418 | Oraimo Aspire 2                 | Laptops             |              3 | LOW STOCK
+       8294 | Oraimo Baby Care Plus           | Baby Care           |              3 | LOW STOCK
+       7875 | Oraimo Clear Case Max           | Cases               |              3 | LOW STOCK
+       8541 | Oraimo Laptop Bag 3             | Laptop Bags         |              3 | LOW STOCK
+       6658 | Oraimo Shirt Plus               | Shirts              |              3 | LOW STOCK
+       6668 | Pumpy Dresse Lite               | Dresses             |              3 | LOW STOCK
+       7563 | Pumpy Kids Clothing Max         | Kids Clothing       |              3 | LOW STOCK
+       6444 | Pumpy Kids Footwear XL          | Kids Footwear       |              3 | LOW STOCK
+       7341 | Pumpy Men Footwear Lite         | Men Footwear        |              3 | LOW STOCK
+       8526 | Pumpy Outdoor Toy Mini          | Outdoor Toys        |              3 | LOW STOCK
+       8411 | Pumpy TV Accessorie 3           | TV Accessories      |              3 | LOW STOCK
+       5314 | Redmi Air Conditioner XL        | Air Conditioners    |              3 | LOW STOCK
+       8972 | Redmi Iron Lite                 | Irons               |              3 | LOW STOCK
+       8149 | Redmi Kids Clothing 3           | Kids Clothing       |              3 | LOW STOCK
+       7417 | Redmi Kids Footwear Mini        | Kids Footwear       |              3 | LOW STOCK
+       7364 | Redmi Men Footwear Mini         | Men Footwear        |              3 | LOW STOCK
+       8860 | Redmi Monitor Max               | Monitors            |              3 | LOW STOCK
+       5042 | Redmi Oral Care Mini            | Oral Care           |              3 | LOW STOCK
+       5245 | Redmi Refrigerator 2            | Refrigerators       |              3 | LOW STOCK
+       5910 | Redmi Shirt Lite                | Shirts              |              3 | LOW STOCK
+       5242 | Samsung Dresse Lite             | Dresses             |              3 | LOW STOCK
+       7918 | Samsung Flour Mini              | Flour               |              3 | LOW STOCK
+       5493 | Samsung Haircare Max            | Haircare            |              3 | LOW STOCK
+       7506 | Samsung Haircare Plus           | Haircare            |              3 | LOW STOCK
+       6524 | Samsung Kettle Lite             | Kettles             |              3 | LOW STOCK
+       7818 | Samsung Mice Plus               | Mice                |              3 | LOW STOCK
+       7995 | Samsung Neo Plus                | Smartphones         |              3 | LOW STOCK
+       7884 | Samsung Oil                     | Oil                 |              3 | LOW STOCK
+       8160 | Samsung Smart TV XL             | Smart TVs           |              3 | LOW STOCK
+       5528 | Sunlight Desktop                | Desktops            |              3 | LOW STOCK
+       8513 | Sunlight Educational Toy Max    | Educational Toys    |              3 | LOW STOCK
+       8396 | Sunlight Fan 2                  | Fans                |              3 | LOW STOCK
+       8459 | Sunlight Flour Plus             | Flour               |              3 | LOW STOCK
+       7363 | Sunlight Flour XL               | Flour               |              3 | LOW STOCK
+       8121 | Sunlight Kettle Max             | Kettles             |              3 | LOW STOCK
+       6750 | Sunlight Outdoor Toy Max        | Outdoor Toys        |              3 | LOW STOCK
+       6829 | Sunlight Paper Good 2           | Paper Goods         |              3 | LOW STOCK
+       8205 | Sunlight Paper Good 3           | Paper Goods         |              3 | LOW STOCK
+       7811 | Sunlight Supplement Plus        | Supplements         |              3 | LOW STOCK
+       7633 | Sunlight Supplement XL          | Supplements         |              3 | LOW STOCK
+       6039 | Tecno Cooker 3                  | Cookers             |              3 | LOW STOCK
+       7095 | Tecno First Aid Plus            | First Aid           |              3 | LOW STOCK
+       5680 | Tecno Men Accessorie Mini       | Men Accessories     |              3 | LOW STOCK
+       5927 | Tecno Mice Lite                 | Mice                |              3 | LOW STOCK
+       5602 | Tecno Over-Ear 3                | Over-Ear            |              3 | LOW STOCK
+       8245 | Tecno Screen Protector Mini     | Screen Protectors   |              3 | LOW STOCK
+       8062 | Tecno Soft Drink 3              | Soft Drinks         |              3 | LOW STOCK
+       5908 | Unilever Laptop Bag Lite        | Laptop Bags         |              3 | LOW STOCK
+       8075 | Unilever Microwave 3            | Microwaves          |              3 | LOW STOCK
+       6020 | Unilever Oral Care              | Oral Care           |              3 | LOW STOCK
+       6165 | Unilever Rugged Case Max        |                     |              3 | LOW STOCK
+       6342 | Unilever True Wirele 3          | True Wireless       |              3 | LOW STOCK
+       8355 | Unilever Women Bag              | Women Bags          |              3 | LOW STOCK
+       7061 | Voltic Baby Care 3              | Baby Care           |              3 | LOW STOCK
+       8791 | Voltic Haircare Mini            | Haircare            |              3 | LOW STOCK
+       7625 | Voltic Iron Lite                | Irons               |              3 | LOW STOCK
+       5053 | Voltic Outdoor Toy Lite         | Outdoor Toys        |              3 | LOW STOCK
+       6926 | Voltic Outdoor Toy Mini         | Outdoor Toys        |              3 | LOW STOCK
+       6320 | Voltic Pro                      | Smartphones         |              3 | LOW STOCK
+       8429 | Voltic Shirt Mini               | Shirts              |              3 | LOW STOCK
+       5213 | Voltic Women Footwear 3         | Women Footwear      |              3 | LOW STOCK
+       5926 | Xiaomi Baby Feeding Mini        | Baby Feeding        |              3 | LOW STOCK
+       8958 | Xiaomi First Aid Lite           | First Aid           |              3 | LOW STOCK
+       6180 | Xiaomi Shirt XL                 | Shirts              |              3 | LOW STOCK
+       6869 | Xiaomi Supplement Plus          | Supplements         |              3 | LOW STOCK
+       7387 | Xiaomi Toiletrie Mini           | Toiletries          |              3 | LOW STOCK
+       6316 | Xiaomi True Wirele Max          | True Wireless       |              3 | LOW STOCK
+       6802 | Yamaha Feature Phone 3          | Feature Phones      |              3 | LOW STOCK
+       7449 | Yamaha Flip Cover Plus          | Cases               |              3 | LOW STOCK
+       8939 | Yamaha In-Ear 3                 | In-Ear              |              3 | LOW STOCK
+       5630 | Yamaha In-Ear Mini              | In-Ear              |              3 | LOW STOCK
+       8961 | Yamaha Men Accessorie Plus      | Men Accessories     |              3 | LOW STOCK
+       7002 | Yamaha Monitor XL               | Monitors            |              3 | LOW STOCK
+       8720 | Yamaha Oil Plus                 | Oil                 |              3 | LOW STOCK
+       6790 | Yamaha Rice 2                   | Rice                |              3 | LOW STOCK
+       7324 | Zeepay Blender Lite             | Blenders            |              3 | LOW STOCK
+       8023 | Zeepay Dresse Mini              | Dresses             |              3 | LOW STOCK
+       6247 | Zeepay Kids Footwear Lite       | Kids Footwear       |              3 | LOW STOCK
+       7332 | Zeepay Oil Lite                 | Oil                 |              3 | LOW STOCK
+       6958 | Zeepay Smart TV XL              | Smart TVs           |              3 | LOW STOCK
+       6481 | Acer Baby Care 3                | Baby Care           |              5 | LOW STOCK
+       5952 | Acer Detergent 3                | Detergents          |              5 | LOW STOCK
+       6694 | Acer First Aid 3                | First Aid           |              5 | LOW STOCK
+       8770 | Acer In-Ear Mini                | In-Ear              |              5 | LOW STOCK
+       5453 | Acer Microwave Plus             | Microwaves          |              5 | LOW STOCK
+       6647 | Acer Sunscreen XL               | Sunscreen           |              5 | LOW STOCK
+       6310 | Anker Air Conditioner Plus      | Air Conditioners    |              5 | LOW STOCK
+       5547 | Anker Car Charger Max           | Chargers            |              5 | LOW STOCK
+       8144 | Anker Juice Mini                | Juices              |              5 | LOW STOCK
+       5745 | Anker Oral Care Max             | Oral Care           |              5 | LOW STOCK
+       6969 | Anker Over-Ear 3                | Over-Ear            |              5 | LOW STOCK
+       7090 | Asus Car Charger Plus           | Chargers            |              5 | LOW STOCK
+       8295 | Asus Educational Toy Mini       | Educational Toys    |              5 | LOW STOCK
+       8868 | Asus Fan Max                    | Fans                |              5 | LOW STOCK
+       7713 | Asus Feature Phone Lite         | Feature Phones      |              5 | LOW STOCK
+       5545 | Asus Haircare Mini              | Haircare            |              5 | LOW STOCK
+       5892 | Asus Monitor XL                 | Monitors            |              5 | LOW STOCK
+       7050 | Asus Soundbar XL                | Soundbars           |              5 | LOW STOCK
+       8037 | Asus Spark                      | Smartphones         |              5 | LOW STOCK
+       6023 | Binatone In-Ear                 | In-Ear              |              5 | LOW STOCK
+       7930 | Binatone Moisturiser Lite       | Moisturisers        |              5 | LOW STOCK
+       7156 | Binatone Outdoor Toy 3          | Outdoor Toys        |              5 | LOW STOCK
+       6540 | Bruhm Baby Care Plus            | Baby Care           |              5 | LOW STOCK
+       7804 | Bruhm Baby Care XL              | Baby Care           |              5 | LOW STOCK
+       7835 | Bruhm Car Charger XL            | Chargers            |              5 | LOW STOCK
+       8674 | Bruhm Desktop Max               | Desktops            |              5 | LOW STOCK
+       5430 | Bruhm Detergent Max             | Detergents          |              5 | LOW STOCK
+       8801 | Bruhm Microwave 3               | Microwaves          |              5 | LOW STOCK
+       8902 | Bruhm Over-Ear Max              | Over-Ear            |              5 | LOW STOCK
+       7742 | Bruhm Power Bank Mini           | Power Banks         |              5 | LOW STOCK
+       7257 | Bruhm Rice 2                    | Rice                |              5 | LOW STOCK
+       8073 | Bruhm Speaker                   | Speakers            |              5 | LOW STOCK
+       5129 | Bruhm True Wirele Lite          | True Wireless       |              5 | LOW STOCK
+       8683 | Dell Desktop 3                  | Desktops            |              5 | LOW STOCK
+       7597 | Dell First Aid Mini             | First Aid           |              5 | LOW STOCK
+       6483 | Dell Keyboard XL                | Keyboards           |              5 | LOW STOCK
+       8627 | Dell Refrigerator 2             | Refrigerators       |              5 | LOW STOCK
+       8567 | Dell Rice                       | Rice                |              5 | LOW STOCK
+       7819 | Dell TV Accessorie Plus         | TV Accessories      |              5 | LOW STOCK
+       7323 | Fanmilk Microwave Plus          | Microwaves          |              5 | LOW STOCK
+       8571 | Fanmilk Moisturiser Plus        | Moisturisers        |              5 | LOW STOCK
+       6192 | Fanmilk Supplement              | Supplements         |              5 | LOW STOCK
+       6928 | Fanmilk Women Accessorie Max    | Women Accessories   |              5 | LOW STOCK
+       9003 | Frytol Car Charger Mini         | Chargers            |              5 | LOW STOCK
+       5271 | Frytol Desktop XL               | Desktops            |              5 | LOW STOCK
+       7951 | Frytol Educational Toy Lite     | Educational Toys    |              5 | LOW STOCK
+       5422 | Frytol First Aid Mini           | First Aid           |              5 | LOW STOCK
+       7362 | Frytol Juice 3                  | Juices              |              5 | LOW STOCK
+       5509 | Frytol Men Accessorie Lite      | Men Accessories     |              5 | LOW STOCK
+       8014 | Frytol Monitor Lite             | Monitors            |              5 | LOW STOCK
+       5738 | Frytol Oil                      | Oil                 |              5 | LOW STOCK
+       6338 | Frytol Paper Good 3             | Paper Goods         |              5 | LOW STOCK
+       6011 | Frytol Soft Drink Max           | Soft Drinks         |              5 | LOW STOCK
+       5307 | Gino Baby Feeding 3             | Baby Feeding        |              5 | LOW STOCK
+       6798 | Gino Blender Mini               | Blenders            |              5 | LOW STOCK
+       7256 | Gino Dresse Plus                | Dresses             |              5 | LOW STOCK
+       9016 | Gino Flip Cover 3               | Cases               |              5 | LOW STOCK
+       5742 | Gino Laptop Bag Max             | Laptop Bags         |              5 | LOW STOCK
+       5482 | Gino Monitor XL                 | Monitors            |              5 | LOW STOCK
+       7903 | Gino Oral Care Mini             | Oral Care           |              5 | LOW STOCK
+       8058 | Gino Over-Ear 3                 | Over-Ear            |              5 | LOW STOCK
+       5942 | Gino Shirt Lite                 | Shirts              |              5 | LOW STOCK
+       5875 | Gino Shirt XL                   | Shirts              |              5 | LOW STOCK
+       6532 | Gino Soft Drink Plus            | Soft Drinks         |              5 | LOW STOCK
+       5898 | Hisense Aspire XL               | Laptops             |              5 | LOW STOCK
+       5366 | Hisense Baby Feeding 2          | Baby Feeding        |              5 | LOW STOCK
+       7355 | Hisense Dresse XL               | Dresses             |              5 | LOW STOCK
+       6251 | Hisense Men Footwear Lite       | Men Footwear        |              5 | LOW STOCK
+       8487 | HP Fan Lite                     | Fans                |              5 | LOW STOCK
+       6013 | HP Flip Cover XL                | Cases               |              5 | LOW STOCK
+       7288 | HP Iron Lite                    | Irons               |              5 | LOW STOCK
+       6335 | HP Iron Mini                    | Irons               |              5 | LOW STOCK
+       5047 | HP Men Accessorie               | Men Accessories     |              5 | LOW STOCK
+       7908 | HP Microwave 3                  | Microwaves          |              5 | LOW STOCK
+       6122 | HP Rice 2                       | Rice                |              5 | LOW STOCK
+       5058 | HP Screen Protector Max         | Screen Protectors   |              5 | LOW STOCK
+       5378 | HP Sugar and Salt               | Sugar and Salt      |              5 | LOW STOCK
+       5703 | HP Sunscreen Lite               | Sunscreen           |              5 | LOW STOCK
+       8880 | HP Sunscreen Lite               | Sunscreen           |              5 | LOW STOCK
+       5433 | HP Tea and Coffee XL            | Tea and Coffee      |              5 | LOW STOCK
+       7173 | Ideal Educational Toy Max       | Educational Toys    |              5 | LOW STOCK
+       6231 | Ideal Kids Clothing Max         | Kids Clothing       |              5 | LOW STOCK
+       7772 | Ideal Laptop Bag Max            | Laptop Bags         |              5 | LOW STOCK
+       5151 | Ideal Men Footwear 3            | Men Footwear        |              5 | LOW STOCK
+       8600 | Ideal Men Footwear XL           | Men Footwear        |              5 | LOW STOCK
+       6364 | Ideal Neo XL                    | Seasonal Promotions |              5 | LOW STOCK
+       5098 | Ideal Paper Good XL             | Paper Goods         |              5 | LOW STOCK
+       6385 | Ideal Rugged Case Lite          | Cases               |              5 | LOW STOCK
+       5883 | Ideal Shirt Plus                | Shirts              |              5 | LOW STOCK
+       8613 | Ideal TV Accessorie Mini        | TV Accessories      |              5 | LOW STOCK
+       5591 | Ideal Women Bag 2               | Women Bags          |              5 | LOW STOCK
+       8450 | Infinix First Aid 3             | First Aid           |              5 | LOW STOCK
+       5274 | Infinix Haircare XL             | Haircare            |              5 | LOW STOCK
+       9001 | Infinix Keyboard                | Keyboards           |              5 | LOW STOCK
+       5160 | Infinix Mice Plus               | Mice                |              5 | LOW STOCK
+       6362 | Infinix Moisturiser 2           | Moisturisers        |              5 | LOW STOCK
+       7205 | Infinix Shirt Mini              | Shirts              |              5 | LOW STOCK
+       8124 | Infinix Shirt XL                | Shirts              |              5 | LOW STOCK
+       8514 | Infinix Sunscreen Max           | Sunscreen           |              5 | LOW STOCK
+       7087 | Itel Blender                    | Blenders            |              5 | LOW STOCK
+       5286 | Itel Fan 3                      | Fans                |              5 | LOW STOCK
+       5895 | Itel Feature Phone 3            | Feature Phones      |              5 | LOW STOCK
+       8675 | Itel Laptop Bag 3               | Laptop Bags         |              5 | LOW STOCK
+       8658 | Itel Monitor Lite               | Monitors            |              5 | LOW STOCK
+       6992 | Itel Rugged Case Mini           | Cases               |              5 | LOW STOCK
+       7677 | Itel Sugar and Salt 2           | Sugar and Salt      |              5 | LOW STOCK
+       5448 | Itel Washing Machine XL         | Washing Machines    |              5 | LOW STOCK
+       6397 | JBL Cooker Mini                 | Cookers             |              5 | LOW STOCK
+       5537 | JBL Detergent 3                 | Detergents          |              5 | LOW STOCK
+       7504 | JBL First Aid Lite              | First Aid           |              5 | LOW STOCK
+       7498 | JBL Flip Cover Mini             | Cases               |              5 | LOW STOCK
+       6611 | JBL Rugged Case Max             | Cases               |              5 | LOW STOCK
+       8625 | JBL Shirt XL                    | Shirts              |              5 | LOW STOCK
+       6510 | JBL Smart TV 2                  | Smart TVs           |              5 | LOW STOCK
+       7794 | JBL Soft Drink 2                | Soft Drinks         |              5 | LOW STOCK
+       6350 | JBL True Wirele Lite            | True Wireless       |              5 | LOW STOCK
+       5113 | JBL Washing Machine Mini        | Washing Machines    |              5 | LOW STOCK
+       5063 | Kasapreko Haircare Lite         | Haircare            |              5 | LOW STOCK
+       7696 | Kasapreko Mice Lite             | Mice                |              5 | LOW STOCK
+       5473 | Kasapreko Mice Lite             | Mice                |              5 | LOW STOCK
+       5251 | Kasapreko Microwave 2           | Microwaves          |              5 | LOW STOCK
+       7949 | Kasapreko Soft Drink Lite       | Soft Drinks         |              5 | LOW STOCK
+       7455 | Kasapreko Women Footwear Lite   | Women Footwear      |              5 | LOW STOCK
+       7974 | Kiwi Car Charger Mini           | Chargers            |              5 | LOW STOCK
+       9002 | Kiwi Haircare Plus              | Haircare            |              5 | LOW STOCK
+       6248 | Kiwi Paper Good                 | Paper Goods         |              5 | LOW STOCK
+       7571 | Kiwi Paper Good Lite            | Paper Goods         |              5 | LOW STOCK
+       5415 | Kiwi Shirt Mini                 | Shirts              |              5 | LOW STOCK
+       5784 | Kiwi Shirt Mini                 | Shirts              |              5 | LOW STOCK
+       5523 | Kiwi Silicone Case Max          | Cases               |              5 | LOW STOCK
+       6643 | Kiwi Smart TV Max               | Smart TVs           |              5 | LOW STOCK
+       6692 | Kiwi Trouser Plus               | Trousers            |              5 | LOW STOCK
+       5463 | Lenovo Baby Feeding             | Baby Feeding        |              5 | LOW STOCK
+       7548 | Lenovo Dresse 2                 | Dresses             |              5 | LOW STOCK
+       9014 | Lenovo Fan Plus                 | Fans                |              5 | LOW STOCK
+       8722 | Lenovo Laptop Bag Plus          | Laptop Bags         |              5 | LOW STOCK
+       5561 | Lenovo Men Accessorie Mini      | Men Accessories     |              5 | LOW STOCK
+       6934 | Lenovo Oral Care Plus           | Oral Care           |              5 | LOW STOCK
+       7515 | Lenovo Shirt Mini               | Shirts              |              5 | LOW STOCK
+       5136 | Lenovo Speaker                  | Speakers            |              5 | LOW STOCK
+       7241 | Lenovo True Wirele 3            | True Wireless       |              5 | LOW STOCK
+       5016 | Lenovo Wall Adapter Max         | Chargers            |              5 | LOW STOCK
+       6144 | Lenovo Water Max                | Water               |              5 | LOW STOCK
+       5848 | Lenovo Women Accessorie         | Women Accessories   |              5 | LOW STOCK
+       6137 | Lenovo Women Accessorie Lite    | Women Accessories   |              5 | LOW STOCK
+       6849 | Lenovo Women Footwear Max       | Women Footwear      |              5 | LOW STOCK
+       8591 | LG Kids Clothing Lite           | Kids Clothing       |              5 | LOW STOCK
+       8948 | LG Men Accessorie               | Men Accessories     |              5 | LOW STOCK
+       5310 | LG Over-Ear                     | Over-Ear            |              5 | LOW STOCK
+       6214 | LG Refrigerator 3               | Refrigerators       |              5 | LOW STOCK
+       8206 | LG Rice Lite                    | Rice                |              5 | LOW STOCK
+       5731 | LG Silicone Case Plus           | Cases               |              5 | LOW STOCK
+       8290 | Melcom Disinfectant             | Disinfectants       |              5 | LOW STOCK
+       7658 | Melcom Outdoor Toy Max          | Outdoor Toys        |              5 | LOW STOCK
+       6924 | Midea Detergent Plus            | Detergents          |              5 | LOW STOCK
+       8941 | Midea Disinfectant 3            | Disinfectants       |              5 | LOW STOCK
+       7325 | Midea Flour 2                   | Flour               |              5 | LOW STOCK
+       7529 | Midea Men Accessorie            | Men Accessories     |              5 | LOW STOCK
+       8955 | Midea Moisturiser 2             | Moisturisers        |              5 | LOW STOCK
+       7551 | Midea Sunscreen 2               | Sunscreen           |              5 | LOW STOCK
+       7687 | Midea Toiletrie Max             | Toiletries          |              5 | LOW STOCK
+       5554 | Nasco Dresse                    | Dresses             |              5 | LOW STOCK
+       6755 | Nasco Neo Mini                  | Smartphones         |              5 | LOW STOCK
+       6067 | Nasco Oral Care                 | Oral Care           |              5 | LOW STOCK
+       8072 | Nasco Soundbar Lite             | Soundbars           |              5 | LOW STOCK
+       9012 | Nestle Car Charger              | Chargers            |              5 | LOW STOCK
+       7486 | Nestle Detergent Plus           | Detergents          |              5 | LOW STOCK
+       5222 | Nestle Fan Mini                 | Fans                |              5 | LOW STOCK
+       5209 | Nestle Flour Max                | Flour               |              5 | LOW STOCK
+       8122 | Nestle Haircare 2               | Haircare            |              5 | LOW STOCK
+       5004 | Nestle In-Ear XL                | In-Ear              |              5 | LOW STOCK
+       8843 | Nestle Mice Max                 | Mice                |              5 | LOW STOCK
+       7215 | Nestle Power Bank               | Power Banks         |              5 | LOW STOCK
+       6657 | Nestle Power Bank Plus          | Power Banks         |              5 | LOW STOCK
+       7797 | Nestle Soft Drink XL            | Soft Drinks         |              5 | LOW STOCK
+       5570 | Nestle Sugar and Salt Plus      | Sugar and Salt      |              5 | LOW STOCK
+       8772 | Nestle Trouser XL               | Trousers            |              5 | LOW STOCK
+       6061 | Nokia Baby Care 3               | Baby Care           |              5 | LOW STOCK
+       5814 | Nokia Blender Lite              | Blenders            |              5 | LOW STOCK
+       7418 | Nokia Flip Cover Mini           | Cases               |              5 | LOW STOCK
+       8223 | Nokia Oral Care XL              | Oral Care           |              5 | LOW STOCK
+       5496 | Nokia Outdoor Toy Plus          | Outdoor Toys        |              5 | LOW STOCK
+       6933 | Nokia Refrigerator Plus         | Refrigerators       |              5 | LOW STOCK
+       6649 | Nokia Shirt Max                 | Shirts              |              5 | LOW STOCK
+       7232 | Nokia Water 3                   | Water               |              5 | LOW STOCK
+       8573 | Nokia Women Accessorie Lite     | Women Accessories   |              5 | LOW STOCK
+       5852 | Oraimo Diaper                   | Diapers             |              5 | LOW STOCK
+       6383 | Oraimo Kettle XL                | Kettles             |              5 | LOW STOCK
+       5469 | Oraimo Kids Clothing XL         | Kids Clothing       |              5 | LOW STOCK
+       8134 | Oraimo Oil XL                   | Oil                 |              5 | LOW STOCK
+       8084 | Oraimo Shirt Max                | Shirts              |              5 | LOW STOCK
+       8248 | Pumpy Air Conditioner Mini      | Air Conditioners    |              5 | LOW STOCK
+       5639 | Pumpy Diaper                    | Diapers             |              5 | LOW STOCK
+       7616 | Pumpy Over-Ear 3                | Over-Ear            |              5 | LOW STOCK
+       7627 | Pumpy Speaker Plus              | Speakers            |              5 | LOW STOCK
+       6979 | Pumpy TV Accessorie 3           | TV Accessories      |              5 | LOW STOCK
+       8259 | Redmi Dresse Lite               | Dresses             |              5 | LOW STOCK
+       8705 | Redmi Dresse Plus               | Dresses             |              5 | LOW STOCK
+       8219 | Redmi First Aid Lite            | First Aid           |              5 | LOW STOCK
+       7474 | Redmi In-Ear Plus               | In-Ear              |              5 | LOW STOCK
+       6759 | Redmi Soft Drink Lite           | Soft Drinks         |              5 | LOW STOCK
+       5082 | Redmi Tea and Coffee Plus       | Tea and Coffee      |              5 | LOW STOCK
+       5915 | Redmi Women Accessorie Lite     | Women Accessories   |              5 | LOW STOCK
+       6678 | Samsung Baby Feeding Max        | Baby Feeding        |              5 | LOW STOCK
+       6138 | Samsung Flour XL                | Flour               |              5 | LOW STOCK
+       7754 | Samsung Kettle Max              | Kettles             |              5 | LOW STOCK
+       7730 | Samsung Men Footwear 2          | Men Footwear        |              5 | LOW STOCK
+       5899 | Samsung Moisturiser Plus        | Moisturisers        |              5 | LOW STOCK
+       8076 | Samsung Smart TV Mini           | Smart TVs           |              5 | LOW STOCK
+       5806 | Samsung Tea and Coffee Max      | Tea and Coffee      |              5 | LOW STOCK
+       5180 | Samsung TV Accessorie Mini      | TV Accessories      |              5 | LOW STOCK
+       8424 | Samsung Washing Machine         | Washing Machines    |              5 | LOW STOCK
+       8147 | Samsung Water 3                 | Water               |              5 | LOW STOCK
+       8186 | Sunlight Detergent XL           | Detergents          |              5 | LOW STOCK
+       8329 | Sunlight Flour Mini             | Flour               |              5 | LOW STOCK
+       7033 | Sunlight Microwave Lite         | Microwaves          |              5 | LOW STOCK
+       7285 | Tecno Disinfectant 3            | Disinfectants       |              5 | LOW STOCK
+       6779 | Tecno Moisturiser XL            | Moisturisers        |              5 | LOW STOCK
+       5684 | Tecno Over-Ear XL               | Over-Ear            |              5 | LOW STOCK
+       5086 | Tecno Rice Lite                 | Rice                |              5 | LOW STOCK
+       8394 | Tecno Shirt Plus                | Shirts              |              5 | LOW STOCK
+       5254 | Tecno Women Accessorie XL       | Women Accessories   |              5 | LOW STOCK
+       7398 | Tecno Women Footwear XL         | Women Footwear      |              5 | LOW STOCK
+       5574 | Unilever Desktop Lite           | Desktops            |              5 | LOW STOCK
+       8832 | Unilever Juice Max              | Juices              |              5 | LOW STOCK
+       5713 | Unilever Kids Footwear          | Kids Footwear       |              5 | LOW STOCK
+       6106 | Unilever Kids Footwear 2        | Kids Footwear       |              5 | LOW STOCK
+       5687 | Unilever Power Bank Mini        | Power Banks         |              5 | LOW STOCK
+       6778 | Voltic Haircare Plus            | Haircare            |              5 | LOW STOCK
+       6648 | Voltic Kids Footwear XL         | Kids Footwear       |              5 | LOW STOCK
+       7021 | Voltic Over-Ear Lite            | Over-Ear            |              5 | LOW STOCK
+       6496 | Voltic Soundbar Mini            | Soundbars           |              5 | LOW STOCK
+       5165 | Voltic Soundbar Plus            | Soundbars           |              5 | LOW STOCK
+       7280 | Voltic Toiletrie 3              | Toiletries          |              5 | LOW STOCK
+       8221 | Xiaomi Detergent 3              | Detergents          |              5 | LOW STOCK
+       6506 | Xiaomi Flip Cover Mini          | Cases               |              5 | LOW STOCK
+       5038 | Xiaomi Iron Lite                | Irons               |              5 | LOW STOCK
+       5457 | Xiaomi Laptop Bag Mini          | Laptop Bags         |              5 | LOW STOCK
+       6489 | Xiaomi Moisturiser Max          | Moisturisers        |              5 | LOW STOCK
+       7225 | Xiaomi Rice Lite                | Rice                |              5 | LOW STOCK
+       8713 | Yamaha Cooker Plus              | Cookers             |              5 | LOW STOCK
+       5855 | Yamaha Disinfectant Max         | Disinfectants       |              5 | LOW STOCK
+       6638 | Yamaha Educational Toy          | Educational Toys    |              5 | LOW STOCK
+       6197 | Yamaha Fan                      | Fans                |              5 | LOW STOCK
+       5498 | Yamaha Juice Max                | Juices              |              5 | LOW STOCK
+       6332 | Yamaha Monitor 2                | Monitors            |              5 | LOW STOCK
+       6498 | Yamaha Over-Ear Mini            | Over-Ear            |              5 | LOW STOCK
+       9005 | Yamaha Refrigerator Lite        | Refrigerators       |              5 | LOW STOCK
+       6381 | Yamaha Trouser XL               | Trousers            |              5 | LOW STOCK
+       7407 | Zeepay Detergent XL             | Detergents          |              5 | LOW STOCK
+       5800 | Zeepay Dresse 2                 | Dresses             |              5 | LOW STOCK
+       7591 | Zeepay Fan Max                  | Fans                |              5 | LOW STOCK
+       7824 | Zeepay Haircare Plus            | Haircare            |              5 | LOW STOCK
+       6907 | Zeepay Keyboard 3               | Keyboards           |              5 | LOW STOCK
+       8496 | Zeepay Kids Clothing Lite       | Kids Clothing       |              5 | LOW STOCK
+       5979 | Zeepay Men Accessorie Max       | Men Accessories     |              5 | LOW STOCK
+       7715 | Zeepay Men Footwear 3           | Men Footwear        |              5 | LOW STOCK
+       6305 | Zeepay Microwave 3              | Microwaves          |              5 | LOW STOCK
+       6600 | Zeepay Oral Care 2              | Oral Care           |              5 | LOW STOCK
+       8654 | Zeepay Trouser Mini             | Trousers            |              5 | LOW STOCK
+       6535 | Zeepay Water 3                  | Water               |              5 | LOW STOCK
+(1685 rows)
+
+ product_id |        product_name         |   category_name   | stock_quantity 
+------------+-----------------------------+-------------------+----------------
+       5057 | Asus Fan                    | Fans              |             -4
+       5005 | LG Mice XL                  | Mice              |             -4
+       5391 | Unilever Keyboard Lite      | Keyboards         |             -4
+       7390 | Ideal Kettle Mini           | Kettles           |             -3
+       8107 | JBL Speaker Mini            | Speakers          |             -2
+       5322 | Midea Rice 3                | Rice              |             -2
+       6399 | Anker Sunscreen Max         | Sunscreen         |             -1
+       8353 | Infinix TV Accessorie       | TV Accessories    |             -1
+       6295 | JBL Kettle Mini             | Kettles           |             -1
+       6148 | Kasapreko Mice              | Mice              |             -1
+       8862 | Sunlight Women Accessorie 2 | Women Accessories |             -1
+       6392 | Tecno Blender 2             | Blenders          |             -1
+       7049 | Tecno Feature Phone 3       | Feature Phones    |             -1
+       8659 | Zeepay Soft Drink 3         | Soft Drinks       |             -1
+(14 rows)
+
